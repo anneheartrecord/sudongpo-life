@@ -1,0 +1,378 @@
+{
+ "ui": {
+  "toc_zh": [
+   "开篇",
+   "一生行迹",
+   "仕途起落",
+   "黄州四年",
+   "数据出处"
+  ],
+  "toc_en": [
+   "Opening",
+   "Journey",
+   "Career",
+   "Huangzhou",
+   "Sources"
+  ],
+  "hero_eyebrow_zh": "1037年至1101年苏轼生平与行迹图谱",
+  "hero_eyebrow_en": "Life and Travels of Su Shi, 1037–1101",
+  "hero_title_en": "The Life of Su Dongpo",
+  "hero_lede_zh": "1101年五月，苏轼北归途经镇江金山寺，在李公麟旧日为他所绘的画像上题下这四句诗。他曾官至翰林学士和礼部尚书，回顾平生功业时，留下的地名只有黄州、惠州、儋州三处贬所。下面从他一生的行迹、仕途起落与黄州四年展开讲述。",
+  "hero_lede_en": "In the fifth lunar month of 1101, on his journey north after a pardon, Su Shi saw an old portrait of himself painted by Li Gonglin at Jinshan Temple in Zhenjiang and inscribed these four lines. Having risen as high as Hanlin Academician and Minister of Rites, he summed up his life's achievements not with official titles, but with three places of banishment: Huangzhou, Huizhou, and Danzhou. What follows traces his travels, official ups and downs, and four years in Huangzhou.",
+  "hero_poem_caption_zh": "《自题金山画像》，1101年五月题于镇江金山寺",
+  "hero_poem_caption_en": "Self-Inscribed Portrait at Jinshan, written at Jinshan Temple, Zhenjiang, fifth lunar month of 1101",
+  "hero_poem_gloss_en": "My heart is like wood already turned to ash,\nMy body like a boat cast loose from its mooring.\nAsk what my life's achievements were:\nHuangzhou, Huizhou, and Danzhou.",
+  "hero_hint_zh": "点击黄州、惠州、儋州印章，跳转至地图对应站点",
+  "hero_hint_en": "Click the Huangzhou, Huizhou, or Danzhou seals to jump to their stops on the map",
+  "route_title_zh": "一生行迹",
+  "route_title_en": "A Lifetime of Travels",
+  "route_lede_zh": "从1056年出川赴京应试，到1101年病逝常州，苏轼四十五年间走过二十四个主要站点。新旧党争推动他不断调任与贬谪，足迹北到定州、登州，南抵海南儋州。",
+  "route_lede_en": "From leaving Sichuan for the capital examinations in 1056 to his death in Changzhou in 1101, Su Shi passed through 24 major stops over 45 years. Factional shifts between reformers and conservatives kept him moving across the empire, from Dingzhou and Dengzhou in the north to Danzhou on Hainan Island.",
+  "route_stat_km_zh": "累计直线行程公里数",
+  "route_stat_km_en": "Approx. Straight-Line Distance (km)",
+  "route_stat_places_zh": "到过不同地点",
+  "route_stat_places_en": "Distinct Places Visited",
+  "route_stat_stops_zh": "主要停驻站点",
+  "route_stat_stops_en": "Major Stops",
+  "route_play_zh": "播放路线",
+  "route_play_en": "Play",
+  "route_pause_zh": "暂停",
+  "route_pause_en": "Pause",
+  "route_prev_zh": "上一站",
+  "route_prev_en": "Previous",
+  "route_next_zh": "下一站",
+  "route_next_en": "Next",
+  "route_office_zh": "官职",
+  "route_office_en": "Office",
+  "route_age_zh": "虚岁",
+  "route_age_en": "Age (Sui)",
+  "curve_title_zh": "仕途起落",
+  "curve_title_en": "Rise and Fall in Office",
+  "curve_lede_zh": "1061年入仕至1101年去世，四十年间苏轼的官阶在六个层级间剧烈摆动。折线上方的印章标出了十六篇名篇的写作年份。",
+  "curve_lede_en": "From entering official service in 1061 to his death in 1101, Su Shi's rank swung sharply across six tiers over forty years. The seals above the curve mark the years when sixteen well-known works were written.",
+  "curve_tiers_zh": [
+   "中枢",
+   "京官",
+   "知州",
+   "副职或闲职",
+   "贬谪安置",
+   "下狱"
+  ],
+  "curve_tiers_en": [
+   "High Court",
+   "Capital Post",
+   "Prefect",
+   "Deputy / Sinecure",
+   "Banished",
+   "Imprisoned"
+  ],
+  "curve_gap_zh": "丁忧守丧空档",
+  "curve_gap_en": "Mourning Leave",
+  "curve_works_zh": "名篇写作年份",
+  "curve_works_en": "Notable Works",
+  "curve_insight_zh": "这 {m} 篇名篇中，有 {n} 篇写于贬谪安置期间。按年份累计，贬谪安置大约只占他四十年仕途的 {p}，却占了这批代表作的大半。",
+  "curve_insight_en": "Of these {m} works, {n} were written while he was banished. Banishment accounts for roughly {p} of his forty-year official career, yet produced more than half of these pieces.",
+  "curve_caveat_zh": "此处仅选取最常被引用的十六篇代表作标示年代，并非苏轼全部诗文的统计。",
+  "curve_caveat_en": "This timeline plots only sixteen frequently cited works, not a complete count of Su Shi's writings.",
+  "huang_title_zh": "黄州四年",
+  "huang_title_en": "Four Years in Huangzhou",
+  "huang_lede_zh": "1080年二月，苏轼因乌台诗案出狱后贬到黄州，名义上是团练副使，实则不得签书公事，也断了朝廷俸禄。他在黄州住了四年，自己开荒种地，在江边先后写下前后《赤壁赋》《定风波》和《黄州寒食诗帖》等名篇。",
+  "huang_lede_en": "In the second lunar month of 1080, after his release from the Censorate prison in the Crow Terrace Poetry Trial, Su Shi was banished to Huangzhou. Holding only a nominal title with no authority to sign official papers and no regular salary, he lived there for four years, farmed waste land, and wrote works including the two Rhapsodies on Red Cliff, Calming the Waves, and the Cold Food Observance Scroll.",
+  "huang_name_head_zh": "东坡居士的由来",
+  "huang_name_head_en": "How Dongpo Got His Name",
+  "huang_name_body_zh": "1081年，友人马正卿替苏轼申请到黄州城东一片荒废的旧营地，面积约数十亩。苏轼亲自开垦耕种，这片地名叫东坡。1082年二月，他在东坡筑起雪堂，自号东坡居士，苏东坡这个名字由此而来。",
+  "huang_name_body_en": "In 1081, Su Shi's friend Ma Zhengqing secured for him a few dozen mu of abandoned military camp land east of Huangzhou. Su Shi cleared and farmed the plot himself; the place was called Dongpo, meaning Eastern Slope. In the second lunar month of 1082, he built Snow Hall there and took the courtesy name Layman of Dongpo, the origin of the name Su Dongpo.",
+  "huang_budget_head_zh": "梁上吊钱",
+  "huang_budget_head_en": "Cash Hanging from the Rafter",
+  "huang_budget_body_zh": "初到黄州断了俸禄，家中人口又多。苏轼每月初取出四千五百钱分成三十块挂在屋梁上，每天天亮用画叉挑下一块，日用限在一百五十钱以内，省下的存进大竹筒待客。",
+  "huang_budget_body_en": "Cut off from his salary with a large household to feed, Su Shi took 4,500 cash at the start of each month, divided it into 30 bundles, and hung them from a roof beam. Each dawn he hooked down one bundle with a picture fork—150 cash for the day—and saved any leftover coins in a bamboo tube for guests.",
+  "huang_budget_btn_zh": "天亮挑下一块",
+  "huang_budget_btn_en": "Hook Down Today's Bundle",
+  "huang_budget_reset_zh": "月初重挂三十块",
+  "huang_budget_reset_en": "Reset Month",
+  "huang_budget_day_zh": "第 {d} 天",
+  "huang_budget_day_en": "Day {d}",
+  "huang_budget_quote_gloss_en": "When I first arrived in Huangzhou, my grain stipend was cut off and my household was large, which worried me in private. So I forced myself to be frugal, keeping daily expenses under one hundred and fifty cash. On the first of each month, I take four thousand five hundred cash, divide it into thirty bundles, and hang them on a roof beam. At dawn I take a picture fork to hook down one bundle, then hide the fork away, and store whatever goes unspent in a large bamboo tube to entertain guests.",
+  "huang_tl_head_zh": "黄州编年",
+  "huang_tl_head_en": "Huangzhou Timeline",
+  "huang_tl_en": [
+   "Arrived in Huangzhou on the first day of the second lunar month; lodged at Dinghui Temple.",
+   "Moved to Lingao Pavilion by the river; began hanging 4,500 cash divided into 30 bundles from the roof beam each month.",
+   "Friend Ma Zhengqing obtained a few dozen mu of abandoned military camp land east of town; Su Shi cleared and farmed it, a site named Dongpo.",
+   "Built Snow Hall at Dongpo and took the courtesy name Layman of Dongpo.",
+   "Caught in rain on the road to Shahu on the seventh day of the third lunar month; wrote Calming the Waves.",
+   "Wrote Two Cold Food Observance Poems at Huangzhou during the Cold Food Festival; the manuscript became the Cold Food Observance Calligraphic Scroll.",
+   "Boated at Red Cliff on the night after the full moon in the seventh lunar month and wrote the First Rhapsody on Red Cliff; around the same time wrote Memories of Red Cliff.",
+   "Visited Red Cliff again on the full moon of the tenth lunar month and wrote the Second Rhapsody on Red Cliff.",
+   "Visited Zhang Huaimin on the night of the twelfth day of the tenth lunar month and wrote Night Walk at Chengtian Temple.",
+   "Transferred to Ruzhou and left Huangzhou."
+  ],
+  "huang_poem_head_zh": "《定风波》",
+  "huang_poem_head_en": "Calming the Waves",
+  "huang_poem_gloss_en": "Pay no mind to the rain piercing the woods and beating the leaves; why not chant and whistle as we walk slowly on?\nA bamboo staff and straw sandals feel lighter than a horse—who is afraid?\nIn one straw rain-cloak, I leave my whole life to the mist and rain.\nA sharp spring breeze sobers me from wine, a slight chill;\nYet the slanting sun over the hilltops comes out to meet us.\nLooking back at the bleak, windswept path we walked, I head home—\nNeither wind and rain, nor clear sky.",
+  "huang_chibi_zh": "黄州赤壁并非三国赤壁之战的战场，苏轼在词里也只写人道是三国周郎赤壁。",
+  "huang_chibi_en": "The Red Cliff in Huangzhou is not the historical site of the Three Kingdoms Battle of Red Cliffs; in his lyric, Su Shi himself wrote only that people say it was Zhou Yu's Red Cliff.",
+  "src_title_zh": "数据口径与出处",
+  "src_title_en": "Methods and Sources",
+  "src_lede_zh": "本页面全部年份、官职、地名与作品年代均依据传世诗文及年谱传记整理，以下说明换算与测算口径。",
+  "src_lede_en": "All dates, offices, locations, and work years on this page are compiled from Su Shi's surviving writings, chronological biographies, and historical records under the conventions below.",
+  "src_conv_zh": [
+   "虚岁计算：以公历年减去 1035。苏轼生于景祐三年十二月十九日，合公历 1037 年 1 月 8 日，按农历年计虚岁，卒年虚岁六十六。",
+   "年份与月份：年份一律采公历，年内月份多依史料用农历，换算到时间轴时以小数近似，误差在一两个月以内。",
+   "地点坐标：地图上的站点与途经地坐标均取自现代地级市或县城位置。",
+   "行程测算：按史料记载的途经地逐段直线连线累计，实际沿水路与陆路跋涉的距离更长。"
+  ],
+  "src_conv_en": [
+   "Age (Sui): Calculated as Gregorian year minus 1035. Born on the nineteenth day of the twelfth lunar month in Jingyou year 3 (January 8, 1037), Su Shi was 66 sui by traditional lunar reckoning at his death.",
+   "Dates: Years are given in the Gregorian calendar; months within a year mostly follow the lunar calendar of historical sources and are mapped onto the timeline as decimal approximations, within one to two months.",
+   "Coordinates: Map coordinates for stops and waypoints use the locations of present-day prefecture-level cities or county seats.",
+   "Distance: Cumulative distance sums straight-line segments between historically recorded waypoints; actual travel by river and road was considerably longer."
+  ],
+  "src_books_en": [
+   "Kong Fanli, Chronological Biography of Su Shi (Su Shi Nianpu), Zhonghua Book Company",
+   "Lin Yutang, The Gay Genius: The Life and Times of Su Tungpo (1947)",
+   "Li Yibing, A New Biography of Su Dongpo (Su Dongpo Xinzhuan)",
+   "Wang Shuizhao and Cui Ming, Biography of Su Shi (Su Shi Zhuan)",
+   "History of Song (Songshi), Biography of Su Shi",
+   "Collected works of Su Shi: Collected Poems, Collected Prose, and Dongpo Yuefu"
+  ],
+  "footer_zh": "此为《苏东坡的一生》第一版演示，后续将持续补充更多行迹站点与诗文条目。",
+  "footer_en": "First demonstration edition of The Life of Su Dongpo; additional stops and writings will be added in future updates."
+ },
+ "stations": {
+  "s01": {
+   "zh_title": "眉山早年与出川",
+   "zh_body": "景祐三年十二月十九日，即公历1037年1月8日，苏轼生于眉州眉山，父亲苏洵，弟弟苏辙。苏轼在眉山度过早年时光，1056年随父亲与弟弟出川，启程前往东京开封府应试。",
+   "en_place": "Meishan, Sichuan",
+   "en_title": "Birth in Meishan and Departure",
+   "en_body": "Born on January 8, 1037 (nineteenth day of the twelfth lunar month, Jingyou year 3) in Meishan, Sichuan, Su Shi grew up with his father Su Xun and younger brother Su Zhe. In 1056, the three left Sichuan together to sit for the capital examinations."
+  },
+  "s02": {
+   "zh_title": "嘉祐二年进士及第",
+   "zh_body": "经成都、剑门、汉中、长安、洛阳北上后，苏轼抵达东京开封府。1057年即嘉祐二年，苏轼考中进士，当届主考官是欧阳修。同年四月，母亲程夫人在眉山去世，苏轼与弟弟动身回乡守丧。",
+   "en_place": "Bianjing (Kaifeng)",
+   "en_title": "Passing the Metropolitan Exam",
+   "en_body": "Traveling north via Chengdu, Jianmen, Hanzhong, Chang'an, and Luoyang, Su Shi reached Bianjing (Kaifeng). In 1057, he passed the metropolitan jinshi examination under chief examiner Ouyang Xiu. That fourth lunar month, his mother Lady Cheng died at home, and the brothers returned to Sichuan for mourning."
+  },
+  "s03": {
+   "zh_title": "返乡守丧与东下",
+   "zh_body": "苏轼在眉山家中为母亲程夫人守丧。1059年丧期届满后，全家乘船离开故乡，沿岷江顺流转入长江东下，穿过三峡抵达江陵，再改走陆路经襄阳、邓州北上进京。",
+   "en_place": "Meishan, Sichuan",
+   "en_title": "Mourning and River Journey",
+   "en_body": "Su Shi observed mourning at home in Meishan for his mother. When the mourning period ended in 1059, the family sailed down the Min River into the Yangtze, passed through the Three Gorges to Jiangling, and continued overland north toward the capital."
+  },
+  "s04": {
+   "zh_title": "制科中第初入仕途",
+   "zh_body": "经乐山、宜宾、重庆、奉节顺江出峡，再由江陵、襄阳、邓州北上，苏轼回到东京开封府。1061年他参加制科考试，考入第三等，朝廷授任他为凤翔府签判，苏轼由此正式入仕。",
+   "en_place": "Bianjing (Kaifeng)",
+   "en_title": "Special Exam and First Post",
+   "en_body": "After sailing past Leshan, Yibin, Chongqing, and Fengjie and traveling overland through Jiangling, Xiangyang, and Dengzhou, Su Shi returned to Bianjing (Kaifeng). In 1061 he passed the special decree examination in the third rank and was appointed Assistant Magistrate of Fengxiang, beginning his official career."
+  },
+  "s05": {
+   "zh_title": "初任凤翔府签判",
+   "zh_body": "苏轼经洛阳、长安抵达凤翔府，任签书凤翔府节度判官厅公事。这是他第一个官职，属于地方副职。赴任途中他写下《和子由渑池怀旧》，内有人生到处知何似，应似飞鸿踏雪泥之句。",
+   "en_place": "Fengxiang, Shaanxi",
+   "en_title": "First Post in Fengxiang",
+   "en_body": "Su Shi traveled through Luoyang and Chang'an to take up his first official post, Assistant Magistrate of Fengxiang Prefecture, a local deputy role. On the way he wrote Replying to Ziyou's Poem on Mianchi, with the lines comparing a life of wandering to a wild swan's footprints in melting snow."
+  },
+  "s06": {
+   "zh_title": "还朝任职连遭家丧",
+   "zh_body": "苏轼回到东京开封府，先后任判登闻鼓院、直史馆。1065年妻子王弗去世，年仅二十七岁。次年即1066年，父亲苏洵也在京病逝，苏轼与弟弟苏辙扶柩经水路返回四川。",
+   "en_place": "Bianjing (Kaifeng)",
+   "en_title": "Capital Return and Bereavements",
+   "en_body": "Returning to Bianjing (Kaifeng), Su Shi served at the Public Petitioners' Drum Office and in the Historiography Institute. His wife Wang Fu died in 1065 at twenty-seven. When his father Su Xun died in 1066, Su Shi and Su Zhe escorted the coffin back to Sichuan by river."
+  },
+  "s07": {
+   "zh_title": "眉山丁忧永别故乡",
+   "zh_body": "兄弟二人扶柩经宿州、泗州、扬州入长江，逆流回到眉山为父亲苏洵守丧。1068年，苏轼续娶王闰之。同年年底他再度离开眉山，这一走便终生未再回过故乡。",
+   "en_place": "Meishan, Sichuan",
+   "en_title": "Mourning and Final Farewell",
+   "en_body": "After escorting his father's coffin by canal and up the Yangtze back to Meishan, Su Shi observed the mourning period at home. In 1068 he married Wang Runzhi. At the end of that year he left Meishan and never returned to his native place again."
+  },
+  "s08": {
+   "zh_title": "论新法不便请外放",
+   "zh_body": "1069年苏轼经川陕陆路回到东京开封府，出任判官告院。当时王安石变法开始，苏轼上书谈论新法不便，在朝中受到排挤，于1071年自请外放离开京城。",
+   "en_place": "Bianjing (Kaifeng)",
+   "en_title": "Opposing the New Policies",
+   "en_body": "Back in Bianjing (Kaifeng) in 1069, Su Shi headed the Bureau of Appointments. As Wang Anshi launched his New Policies reforms, Su Shi submitted memorials arguing against their drawbacks; facing political pressure at court, he requested a provincial posting in 1071."
+  },
+  "s09": {
+   "zh_title": "初到杭州任通判",
+   "zh_body": "1071年底，苏轼经陈州、颍州、扬州、苏州等地南下，第一次来到杭州，出任杭州通判，担任一州副长官。在任期间，他写下《饮湖上初晴后雨》，诗中把西湖比作西子。",
+   "en_place": "Hangzhou, Zhejiang",
+   "en_title": "First Posting in Hangzhou",
+   "en_body": "Arriving in late 1071 via Chenzhou, Yingzhou, Yangzhou, and Suzhou, Su Shi came to Hangzhou for the first time as Vice-Prefect. During this term he wrote Drinking on the Lake in Clear Weather and Rain, comparing West Lake to the ancient beauty Xizi."
+  },
+  "s10": {
+   "zh_title": "知密州写三首名篇",
+   "zh_body": "1074年底，苏轼出任知密州，这是他第一次做一州长官。1075年正月他写《江城子·乙卯正月二十日夜记梦》悼念亡妻王弗，冬天写《江城子·密州出猎》，1076年中秋又写《水调歌头》寄给苏辙。",
+   "en_place": "Mizhou (Zhucheng, Shandong)",
+   "en_title": "Prefect of Mizhou",
+   "en_body": "In late 1074 Su Shi became Prefect of Mizhou, his first post as head of a prefecture. In the first lunar month of 1075 he wrote a dream-elegy to his late wife Wang Fu and that winter wrote Hunting at Mizhou; at Mid-Autumn 1076 he sent Water Melody to Su Zhe."
+  },
+  "s11": {
+   "zh_title": "知徐州率众抗洪",
+   "zh_body": "1077年苏轼经济南改任知徐州。当年秋天黄河决口，洪水围城，苏轼在城墙上搭棚居住，过家门而不入，率众筑堤，徐州城得以保全。1078年他在城东门修筑黄楼。",
+   "en_place": "Xuzhou, Jiangsu",
+   "en_title": "Flood Defense in Xuzhou",
+   "en_body": "In 1077 Su Shi moved via Jinan to serve as Prefect of Xuzhou. When the Yellow River breached its banks that autumn and surrounded the city, he camped on the city wall, passed his own door without entering, and led the defense until the dikes held. The next year he built the Yellow Tower at the east gate."
+  },
+  "s12": {
+   "zh_title": "赴湖州任上被捕",
+   "zh_body": "1079年苏轼改知湖州，到任只有约三个月。当年七月二十八日，他在湖州任上被捕，随即押解进京。此前御史从他的诗文里摘取字句，指控他借诗文讥讽朝政。",
+   "en_place": "Huzhou, Zhejiang",
+   "en_title": "Arrested in Huzhou",
+   "en_body": "In 1079 Su Shi was transferred to serve as Prefect of Huzhou, where he stayed only about three months. On the twenty-eighth day of the seventh lunar month, he was arrested and escorted to the capital after censors excerpted lines from his poems and prose as satire against the court."
+  },
+  "s13": {
+   "zh_title": "乌台诗案下狱百日",
+   "zh_body": "1079年八月十八日，苏轼被押回东京开封府并关进御史台狱，接受审讯一百多天。十二月二十八日全案结案，苏轼出狱并被贬往黄州。御史台又称乌台，这桩案件史称乌台诗案。",
+   "en_place": "Bianjing (Kaifeng)",
+   "en_title": "Crow Terrace Poetry Trial",
+   "en_body": "Brought back to Bianjing (Kaifeng), Su Shi was confined in the Censorate prison on the eighteenth day of the eighth lunar month and interrogated for over a hundred days. On the twenty-eighth day of the twelfth lunar month, he was released and banished to Huangzhou in what became known as the Crow Terrace Poetry Trial."
+  },
+  "s14": {
+   "zh_title": "贬谪黄州号东坡",
+   "zh_body": "1080年二月一日到黄州，任黄州团练副使、本州安置，先后寓居定惠院与临皋亭。1081年他开垦城东旧营地东坡，自号东坡居士。1082年写出前后《赤壁赋》《定风波》《念奴娇·赤壁怀古》和《黄州寒食诗帖》。",
+   "en_place": "Huangzhou (Huanggang, Hubei)",
+   "en_title": "Banishment to Huangzhou",
+   "en_body": "Arriving in Huangzhou in early 1080 as Deputy Militia Commander under local surveillance, Su Shi lived at Dinghui Temple and then Lingao Pavilion. In 1081 he farmed the Dongpo plot and called himself Layman of Dongpo. In 1082 he wrote both Red Cliff Rhapsodies, Memories of Red Cliff, Calming the Waves, and the Cold Food Observance Scroll."
+  },
+  "s15": {
+   "zh_title": "东下金陵会王安石",
+   "zh_body": "苏轼改授汝州团练副使，四月离开黄州沿江东下，途经九江、庐山时写下《题西林壁》。七月他在金陵见到退居钟山的王安石，两人一同谈诗说佛。随后苏轼上表请求在常州居住。",
+   "en_place": "Jinling (Nanjing, Jiangsu)",
+   "en_title": "Meeting Wang Anshi in Jinling",
+   "en_body": "Reassigned as Deputy Militia Commander of Ruzhou, Su Shi left Huangzhou downstream in the fourth lunar month, writing Written on the Wall of West Forest Temple while visiting Mount Lu. In the seventh lunar month he met the retired Wang Anshi in Jinling (Nanjing) to discuss poetry and Buddhism, then petitioned to reside in Changzhou."
+  },
+  "s16": {
+   "zh_title": "知登州五日召还",
+   "zh_body": "1085年神宗去世，高太后听政，旧党人物陆续回朝。苏轼获准在常州居住后不久，朝廷起用他担任知登州，但他北上到任仅仅五天，便再次奉诏被召回京城。",
+   "en_place": "Dengzhou (Penglai, Shandong)",
+   "en_title": "Five Days as Prefect of Dengzhou",
+   "en_body": "In 1085 Emperor Shenzong died and Empress Dowager Gao took the regency, bringing the conservative faction back to court. Soon after receiving permission to settle in Changzhou, Su Shi was appointed Prefect of Dengzhou, only to be summoned back to the capital five days after taking office."
+  },
+  "s17": {
+   "zh_title": "重返中枢任翰林",
+   "zh_body": "回京后苏轼在一年多里连升数级，1086年出任翰林学士知制诰，替皇帝起草诏令。然而他反对司马光全盘废除免役法，与旧党同僚也产生了冲突，只得再次请求外放。",
+   "en_place": "Bianjing (Kaifeng)",
+   "en_title": "Hanlin Academician at Court",
+   "en_body": "Back in Bianjing (Kaifeng), Su Shi rose several ranks within little over a year, becoming Hanlin Academician in 1086 to draft imperial edicts. Because he opposed Sima Guang's wholesale abolition of the Hired Service Act, he clashed with his own conservative colleagues and again requested a provincial post."
+  },
+  "s18": {
+   "zh_title": "再赴杭州筑苏堤",
+   "zh_body": "1089年苏轼第二次来到杭州，这次出任知杭州，成为一州长官。1090年他主持疏浚西湖，并用湖中挖出的葑泥修筑起一道横贯湖面的长堤，后人将这道堤岸称为苏堤。",
+   "en_place": "Hangzhou, Zhejiang",
+   "en_title": "Second Term in Hangzhou",
+   "en_body": "In 1089 Su Shi returned to Hangzhou, this time as Prefect. In 1090 he organized the dredging of West Lake and used the cleared silt and water-grass mats to build a long causeway across the lake, later named Su Causeway."
+  },
+  "s19": {
+   "zh_title": "短暂回朝连知两州",
+   "zh_body": "1091年苏轼先被召回东京开封府，担任翰林学士承旨，几个月后即外放知颍州。1092年他改任知扬州，在一年多时间里历经召还与两度出守地方。",
+   "en_place": "Yangzhou, Jiangsu",
+   "en_title": "Posting to Yingzhou and Yangzhou",
+   "en_body": "Recalled briefly to the capital in 1091 as Senior Hanlin Academician, Su Shi was sent out again after a few months to serve as Prefect of Yingzhou, and then transferred in 1092 to become Prefect of Yangzhou."
+  },
+  "s20": {
+   "zh_title": "官至尚书政局再变",
+   "zh_body": "1092年苏轼奉召回京，出任兵部尚书，不久改任礼部尚书，这是他一生官位的最高点。1093年妻子王闰之病逝，同年高太后去世，朝中政局随之再度改变。",
+   "en_place": "Bianjing (Kaifeng)",
+   "en_title": "Minister of War and Rites",
+   "en_body": "Recalled to Bianjing (Kaifeng) in 1092, Su Shi served as Minister of War and soon after as Minister of Rites, the highest offices of his career. In 1093 his second wife Wang Runzhi died, followed by Empress Dowager Gao, shifting power at court once more."
+  },
+  "s21": {
+   "zh_title": "知定州后遭贬南行",
+   "zh_body": "1093年苏轼经大名、真定出任知定州，在北方边郡整顿军纪。1094年哲宗亲政，新党重新掌权，苏轼随后遭到贬谪，启程离开北方。",
+   "en_place": "Dingzhou, Hebei",
+   "en_title": "Frontier Post in Dingzhou",
+   "en_body": "Sent north via Daming and Zhending to serve as Prefect of Dingzhou in 1093, Su Shi tightened military discipline on the northern frontier. In 1094 Emperor Zhezong assumed personal rule, the reform faction returned to power, and Su Shi was banished."
+  },
+  "s22": {
+   "zh_title": "翻越大庾岭贬惠州",
+   "zh_body": "1094年苏轼先贬英州，途中再贬为宁远军节度副使、惠州安置，经九江、虔州翻越大庾岭进入岭南。1096年侍妾王朝云在惠州去世，年三十四。在惠州期间写下《惠州一绝》。",
+   "en_place": "Huizhou, Guangdong",
+   "en_title": "Across Dayu Pass to Huizhou",
+   "en_body": "First demoted toward Yingzhou and then reassigned en route to Huizhou, Su Shi crossed Dayu Pass into Lingnan via Jiujiang and Qianzhou. In 1096 his companion Wang Zhaoyun died in Huizhou at thirty-four. There he wrote the Quatrain in Huizhou."
+  },
+  "s23": {
+   "zh_title": "渡海赴儋州与弟别",
+   "zh_body": "1097年苏轼虚岁六十二，幼子苏过随行，任琼州别驾、昌化军安置。途中在藤州与苏辙相遇，同行至雷州后分别，这是兄弟最后一面。他在儋州办学讲书，1100年徽宗即位遇赦，六月二十日夜渡海北归。",
+   "en_place": "Danzhou, Hainan",
+   "en_title": "Exile Across the Sea to Danzhou",
+   "en_body": "At sixty-two sui in 1097, Su Shi crossed the sea to Danzhou with his youngest son Su Guo. On the way he met Su Zhe in Tengzhou and traveled with him to Leizhou before their final parting. He taught and opened a school in Danzhou until Emperor Huizong's accession in 1100 brought a pardon, and he crossed back north by night on the twentieth of the sixth lunar month."
+  },
+  "s24": {
+   "zh_title": "金山题像常州病逝",
+   "zh_body": "北归复朝奉郎、提举成都玉局观。1101年五月，苏轼行经镇江金山寺，见到李公麟早年为他所绘的画像，写下《自题金山画像》。同年七月二十八日，苏轼在常州去世，虚岁六十六。",
+   "en_place": "Changzhou, Jiangsu",
+   "en_title": "Jinshan Portrait and Death in Changzhou",
+   "en_body": "Restored as Court Gentleman for Ceremonial Service and Superintendent of the Chengdu Yuju Abbey on his return north, Su Shi saw Li Gonglin's old portrait of him at Jinshan Temple in Zhenjiang in the fifth lunar month of 1101 and inscribed his self-portrait poem. On the twenty-eighth day of the seventh lunar month, he died in Changzhou at sixty-six sui."
+  }
+ },
+ "works": {
+  "w01": {
+   "en_title": "Replying to Ziyou's Poem on Mianchi",
+   "en_gloss": "What is a person's wandering life like? Like a wild swan leaving footprints on melting snow."
+  },
+  "w02": {
+   "en_title": "Drinking on the Lake in Clear Weather and Rain",
+   "en_gloss": "West Lake is like the ancient beauty Xizi, becoming in either light powder or heavy makeup."
+  },
+  "w03": {
+   "en_title": "River Town: Dreaming on the Night of the Twentieth, First Month (1075)",
+   "en_gloss": "Ten years apart in life and death, both dim and distant; without even trying to recall, impossible to forget."
+  },
+  "w04": {
+   "en_title": "River Town: Hunting at Mizhou",
+   "en_gloss": "This old man gives way to youthful daring once more, leading a yellow hound on the left and bearing a goshawk on the right."
+  },
+  "w05": {
+   "en_title": "Water Melody: When Will the Bright Moon Come?",
+   "en_gloss": "May we only live long and well, sharing the same bright moon across a thousand li."
+  },
+  "w06": {
+   "en_title": "Calming the Waves",
+   "en_gloss": "A bamboo staff and straw sandals feel lighter than a horse—who is afraid? In one straw rain-cloak, I leave my whole life to the mist and rain."
+  },
+  "w07": {
+   "en_title": "Cold Food Observance Calligraphic Scroll",
+   "en_gloss": "Since I came to Huangzhou, three Cold Food festivals have already passed."
+  },
+  "w08": {
+   "en_title": "Charm of a Maiden Singer: Memories of Red Cliff",
+   "en_gloss": "The great river flows east, its waves washing away all the gallant figures of a thousand ages."
+  },
+  "w09": {
+   "en_title": "First Rhapsody on Red Cliff",
+   "en_gloss": "Only the clear breeze on the river and the bright moon between the hills become music when the ear meets them and color when the eye beholds them."
+  },
+  "w10": {
+   "en_title": "Second Rhapsody on Red Cliff",
+   "en_gloss": "The mountains stand high, the moon looks small, and as the water drops, the rocks emerge."
+  },
+  "w11": {
+   "en_title": "Night Walk at Chengtian Temple",
+   "en_gloss": "What night lacks moonlight, and what place lacks bamboo and cypress? There are simply few idle people like the two of us."
+  },
+  "w12": {
+   "en_title": "Written on the Wall of West Forest Temple",
+   "en_gloss": "Why we cannot know the true face of Mount Lu is only because we ourselves stand within the mountain."
+  },
+  "w13": {
+   "en_title": "Evening Scene on a Spring River by Huichong",
+   "en_gloss": "Two or three sprays of peach blossom outside the bamboo; the ducks are first to know when the spring river warms."
+  },
+  "w14": {
+   "en_title": "Quatrain in Huizhou",
+   "en_gloss": "Eating three hundred lychees a day, I would gladly remain a person of Lingnan forever."
+  },
+  "w15": {
+   "en_title": "Crossing the Sea on the Night of the Twentieth, Sixth Month",
+   "en_gloss": "Nine deaths in the southern wilderness leave me no regret; this journey surpasses every wonder of my life."
+  },
+  "w16": {
+   "en_title": "Self-Inscribed Portrait at Jinshan",
+   "en_gloss": "Ask what my life's achievements were: Huangzhou, Huizhou, and Danzhou."
+  }
+ }
+}

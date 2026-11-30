@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="1101年五月，苏轼北归途经镇江金山寺，在李公麟旧日为他所绘的画像上题下这四句诗。他曾官至翰林学士和礼部尚书，回顾平生功业时，留下的地名只有黄州、惠州、儋州三处贬所。下面从他一生的行迹、仕途起落与黄州四年展开讲述。">
+<title>苏东坡的一生</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;600;900&family=Zhi+Mang+Xing&display=swap">
+<style>
+/* Layout: a hand-scroll read top to bottom; main column plus a right-rail contents list. Two set pieces: an ink map of the journey and a stepped career ridge. */
+:root{
+  /* Palette from Northern Song blue-green landscape painting: silk ground, ink, azurite, malachite, ochre, cinnabar seal */
+  --silk:#E2DAC4; --silk-2:#D8CFB5; --silk-3:#CCC2A6;
+  --ink:#1C2220; --ink-2:#4C5550; --ink-3:#7D847C;
+  --qing:#2A5A83; --lv:#3B7A5F; --zhe:#93552A; --zhu:#B0372A; --tong:#86672D;
+  --seal-fg:#F8F1E2; --sea:#D4D3C2; --land:#E9E2CE; --river:#5B8BA6;
+  --line:rgba(28,34,32,.17); --weave:rgba(90,70,30,.035); --shade:rgba(147,85,42,.10);
+  --f-brush:"Zhi Mang Xing","Xingkai SC","STXingkai","Kaiti SC","STKaiti","KaiTi",serif;
+  --f-kai:"Ma Shan Zheng","Kaiti SC","STKaiti","KaiTi",serif;
+  --f-song:"Noto Serif SC","Songti SC","STSong","SimSun",serif;
+  --f-en:"EB Garamond","Noto Serif SC",Georgia,serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --silk:#10181C; --silk-2:#162127; --silk-3:#1E2C33;
+  --ink:#E8E2D3; --ink-2:#AEB4AA; --ink-3:#7E8780;
+  --qing:#88B1D5; --lv:#7EBB9D; --zhe:#D79B5F; --zhu:#E3654F; --tong:#CFA75D;
+  --seal-fg:#FFF7EA; --sea:#0B1316; --land:#18252B; --river:#6E9DB7;
+  --line:rgba(232,226,211,.15); --weave:rgba(255,255,255,.014); --shade:rgba(215,155,95,.10);
+  color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --silk:#10181C; --silk-2:#162127; --silk-3:#1E2C33;
+  --ink:#E8E2D3; --ink-2:#AEB4AA; --ink-3:#7E8780;
+  --qing:#88B1D5; --lv:#7EBB9D; --zhe:#D79B5F; --zhu:#E3654F; --tong:#CFA75D;
+  --seal-fg:#FFF7EA; --sea:#0B1316; --land:#18252B; --river:#6E9DB7;
+  --line:rgba(232,226,211,.15); --weave:rgba(255,255,255,.014); --shade:rgba(215,155,95,.10);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
+body{margin:0;background-color:var(--silk);color:var(--ink);font-family:var(--f-song);font-size:16px;line-height:1.85;
+  background-image:repeating-linear-gradient(0deg,var(--weave) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,var(--weave) 0 1px,transparent 1px 3px);
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+html[lang="en"] body{font-family:var(--f-en);font-size:18px;line-height:1.6}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--silk)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--qing);outline-offset:3px;border-radius:2px}
+h1,h2,h3{text-wrap:balance;font-weight:400;margin:0}
+p{margin:0}
+.num{font-variant-numeric:tabular-nums lining-nums}
+
+/* top bar */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--silk) 90%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar-in{max-width:1320px;margin:0 auto;display:flex;align-items:center;gap:14px;padding-block:9px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.brand{display:flex;align-items:center;gap:10px;white-space:nowrap;font-family:var(--f-kai);font-size:20px;text-decoration:none;color:var(--ink)}
+.seal{display:inline-grid;place-items:center;background:var(--zhu);color:var(--seal-fg);font-family:var(--f-kai);line-height:1;border-radius:3px;box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--seal-fg) 35%,transparent)}
+.seal-mini{width:28px;height:28px;font-size:13px;grid-template-columns:1fr 1fr;padding:3px;gap:0;direction:rtl}
+.seal-mini i{font-style:normal;writing-mode:vertical-rl}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0;margin-left:6px}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;padding:5px 11px;border-radius:999px;color:var(--ink-2);text-decoration:none;font-size:14px;line-height:1.4}
+.tabs a.on{background:var(--ink);color:var(--silk)}
+.lang{margin-left:auto;display:flex;border:1px solid var(--line);border-radius:999px;padding:2px;flex:none}
+.lang button{border:0;background:none;padding:3px 12px;border-radius:999px;cursor:pointer;font-size:14px;line-height:1.4;color:var(--ink-2)}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--silk)}
+@media (max-width:560px){.brand span{display:none}}
+@media (min-width:1180px){.tabs{display:none}}
+
+/* shell */
+.shell{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr);column-gap:56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{min-width:0}
+.toc{display:none}
+@media (min-width:1180px){
+  .shell{grid-template-columns:minmax(0,1fr) 180px}
+  .toc{display:block;position:sticky;top:calc(env(safe-area-inset-top,0px) + 76px);align-self:start;padding-top:64px}
+}
+.toc ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
+.toc a{display:flex;align-items:center;gap:10px;padding:7px 0 7px 16px;margin-left:-1px;border-left:2px solid transparent;color:var(--ink-3);text-decoration:none;font-size:15px;line-height:1.4;transition:color .2s,border-color .2s}
+.toc a:hover{color:var(--ink)}
+.toc a.on{color:var(--ink);border-left-color:var(--zhu)}
+.toc-k{font-family:var(--f-kai);font-size:13px;color:var(--ink-3);letter-spacing:.2em;margin:0 0 10px 16px}
+html[lang="en"] .toc-k{font-family:var(--f-en);letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+
+section{padding-block:72px;border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+.sec-h h2{font-family:var(--f-kai);font-size:clamp(34px,4.6vw,46px);line-height:1.15}
+html[lang="en"] .sec-h h2{font-family:var(--f-en);font-weight:600;letter-spacing:-.01em}
+.lede{max-width:44em;color:var(--ink-2);font-size:17px}
+html[lang="en"] .lede{max-width:38em;font-size:19px}
+
+/* hero */
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center;padding-block:56px 64px;border-top:0;isolation:isolate}
+.hero>*{min-width:0}
+@media (max-width:860px){.hero{grid-template-columns:minmax(0,1fr);gap:28px}}
+.eyebrow{font-size:14px;letter-spacing:.18em;color:var(--ink-3)}
+html[lang="en"] .eyebrow{letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+.hero h1{font-family:var(--f-kai);font-size:clamp(54px,8.4vw,96px);line-height:1.05;margin:.18em 0 .32em}
+html[lang="en"] .hero h1{font-family:var(--f-en);font-style:italic;font-size:clamp(44px,6.2vw,74px);letter-spacing:-.01em}
+.hero .lede{font-size:18px}
+html[lang="en"] .hero .lede{font-size:20px}
+.places{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap;align-items:center}
+.place-seal{width:46px;height:84px;font-size:25px;border:0;cursor:pointer;grid-template-rows:1fr 1fr;padding:6px 0;transition:transform .2s}
+.place-seal i{font-style:normal;line-height:1}
+.place-seal:hover{transform:rotate(-4deg) scale(1.04)}
+.hint{font-size:14px;color:var(--ink-3);margin-top:12px}
+.cta{margin-top:26px;display:inline-flex;align-items:center;gap:10px;border:1px solid var(--ink);background:transparent;padding:9px 18px;border-radius:999px;cursor:pointer;font-size:16px}
+.cta:hover{background:var(--ink);color:var(--silk)}
+.cta svg{width:16px;height:16px}
+.poem-box{display:flex;flex-direction:column;align-items:center;gap:18px}
+.poem{writing-mode:vertical-rl;font-family:var(--f-brush);font-size:clamp(38px,5vw,58px);line-height:1.45;letter-spacing:.14em;margin:0;color:var(--ink)}
+.poem span{display:block}
+.poem span:last-child{color:var(--zhu)}
+.poem-cap{font-size:14px;color:var(--ink-3);text-align:center}
+.gloss{font-family:var(--f-en);font-style:italic;color:var(--ink-2);font-size:17px;line-height:1.55;white-space:pre-line}
+.hero .gloss{text-align:center;max-width:24em}
+.ridges{position:absolute;left:0;right:0;bottom:0;height:150px;z-index:-1;pointer-events:none;opacity:.55}
+.ridges svg{width:100%;height:100%;display:block}
+
+/* atlas */
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:30px 0 22px;max-width:680px}
+.stat b{display:block;font-family:var(--f-song);font-weight:900;font-size:clamp(28px,4vw,40px);line-height:1.1;font-variant-numeric:tabular-nums}
+html[lang="en"] .stat b{font-family:var(--f-en);font-weight:600}
+.stat span{font-size:13px;color:var(--ink-3);line-height:1.4;display:block;margin-top:4px}
+.atlas{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:940px){.atlas{grid-template-columns:1fr}}
+.map-wrap{position:relative;background:var(--sea);border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.map-wrap svg{display:block;width:100%;height:auto}
+.map-svg text{font-family:var(--f-song);paint-order:stroke;stroke:var(--land);stroke-width:3px;stroke-linejoin:round}
+html[lang="en"] .map-svg text{font-family:var(--f-en)}
+.pl{cursor:pointer}
+.pl circle.dot{fill:var(--silk);stroke:var(--ink-2);stroke-width:1.4;transition:fill .3s}
+.pl.seen circle.dot{fill:var(--ink)}
+.pl text{font-size:15px;fill:var(--ink-2)}
+.pl.seen text{fill:var(--ink)}
+.pl:hover text{fill:var(--zhu)}
+.leg{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.leg.future{stroke:var(--ink-3);stroke-width:1;stroke-dasharray:2 5;opacity:.45}
+.leg.past{stroke-width:2.6;opacity:.9}
+.leg.now{stroke-width:3.6}
+.marker circle.core{fill:var(--zhu)}
+.marker circle.halo{fill:none;stroke:var(--zhu);stroke-width:1.5;animation:halo 2.2s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes halo{from{transform:scale(.6);opacity:.9}to{transform:scale(2.4);opacity:0}}
+.ctrl{display:flex;align-items:center;gap:8px;margin-top:14px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--silk-2);padding:6px 14px;border-radius:999px;cursor:pointer;font-size:14px;line-height:1.4;display:inline-flex;align-items:center;gap:6px}
+.btn:hover{border-color:var(--ink-2)}
+.btn.primary{background:var(--ink);color:var(--silk);border-color:var(--ink)}
+.scrub{flex:1 1 200px;min-width:0;accent-color:var(--zhu)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:13px;color:var(--ink-2);line-height:1.4}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{display:inline-block;width:22px;height:3px;border-radius:2px}
+.legend i.dash{height:0;border-top:2px dotted var(--ink-3);background:none}
+.map-note{font-size:13px;color:var(--ink-3);margin-top:8px;line-height:1.6}
+.card{background:var(--silk-2);border:1px solid var(--line);border-radius:3px;padding:22px 22px 24px;position:relative;min-width:0}
+@media (min-width:941px){.card{position:sticky;top:calc(env(safe-area-inset-top,0px) + 76px)}}
+.card-n{font-size:13px;color:var(--ink-3);letter-spacing:.08em}
+.card-place{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:6px}
+.card-place h3{font-family:var(--f-kai);font-size:46px;line-height:1}
+html[lang="en"] .card-place h3{font-family:var(--f-en);font-size:38px;font-weight:600}
+.card-place small{color:var(--ink-3);font-size:14px}
+.card-title{font-size:19px;margin-top:12px;font-weight:600}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;margin:14px 0;font-size:14px;line-height:1.6}
+.kv dt{color:var(--ink-3)}
+.kv dd{margin:0}
+.card-body{font-size:16px}
+html[lang="en"] .card-body{font-size:17px}
+.works-h{font-size:13px;color:var(--ink-3);margin:18px 0 8px;letter-spacing:.08em}
+.work{border-left:2px solid var(--zhu);padding:2px 0 2px 12px;margin-bottom:12px}
+.work b{font-weight:600;font-size:15px}
+.wplace{font-size:13px;color:var(--ink-3)}
+.work q{display:block;quotes:none;font-family:var(--f-kai);font-size:20px;line-height:1.5;margin-top:2px}
+.work .gloss{font-size:15px}
+.via{font-size:13px;color:var(--ink-3);margin-top:14px;line-height:1.6}
+
+/* curve */
+.curve-wrap{overflow-x:auto;margin-top:28px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding-block:8px}
+.curve-wrap svg{display:block;width:100%;min-width:760px;height:auto}
+.curve-svg text{font-family:var(--f-song);fill:var(--ink-2)}
+html[lang="en"] .curve-svg text{font-family:var(--f-en)}
+.wseal{cursor:pointer}
+.wseal rect{fill:var(--zhu);transition:transform .15s;transform-box:fill-box;transform-origin:center}
+.wseal:hover rect,.wseal.on rect{transform:scale(1.25)}
+.wseal.on rect{stroke:var(--ink);stroke-width:1.5}
+.wdetail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px 32px;margin-top:22px;align-items:start}
+@media (max-width:760px){.wdetail{grid-template-columns:1fr}}
+.wdetail .meta{font-size:13px;color:var(--ink-3);letter-spacing:.06em}
+.wdetail h3{font-size:22px;font-weight:600;margin-top:4px}
+.wdetail q{display:block;quotes:none;font-family:var(--f-kai);font-size:clamp(24px,3vw,32px);line-height:1.5}
+.insight{margin-top:30px;padding:18px 22px;background:var(--silk-2);border:1px solid var(--line);border-radius:3px;max-width:52em}
+.insight p{font-size:17px}
+.insight small{display:block;margin-top:8px;font-size:13px;color:var(--ink-3);line-height:1.6}
+.hint2{font-size:13px;color:var(--ink-3);margin-top:8px}
+
+/* huangzhou */
+.hz-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:28px;margin-top:34px}
+@media (max-width:900px){.hz-grid{grid-template-columns:1fr}}
+.panel{background:var(--silk-2);border:1px solid var(--line);border-radius:3px;padding:22px;min-width:0}
+.panel h3{font-size:19px;font-weight:600;margin-bottom:10px}
+.dongpo{display:flex;gap:18px;align-items:flex-start}
+.dongpo-big{font-family:var(--f-brush);font-size:96px;line-height:.95;writing-mode:vertical-rl;color:var(--ink);flex:none}
+.dongpo .seal{width:44px;height:44px;font-size:16px;margin-top:10px;grid-template-columns:1fr 1fr;padding:4px;direction:rtl}
+@media (max-width:600px){.dongpo-big{font-size:64px}.dongpo{gap:14px}}
+.dongpo .seal i{font-style:normal;writing-mode:vertical-rl}
+.budget svg{display:block;width:100%;height:auto;margin:6px 0 4px}
+.coin-str{cursor:pointer;transition:transform .5s cubic-bezier(.3,.7,.2,1),opacity .5s}
+.coin-str.gone{transform:translateY(-40px);opacity:0;pointer-events:none}
+.budget-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:6px}
+.budget-row .count{font-size:14px;color:var(--ink-2)}
+.math{font-family:var(--f-song);font-weight:600;font-size:17px;font-variant-numeric:tabular-nums;margin-top:4px}
+html[lang="en"] .math{font-family:var(--f-en)}
+.quote{margin-top:14px;font-size:14px;line-height:1.8;color:var(--ink-2);border-left:2px solid var(--line);padding-left:12px}
+.quote cite{display:block;font-style:normal;font-size:12px;color:var(--ink-3);margin-top:4px}
+.hz-grid2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;margin-top:28px}
+@media (max-width:900px){.hz-grid2{grid-template-columns:1fr}}
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:46px;top:6px;bottom:6px;width:1px;background:var(--line)}
+.tl li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:20px;padding:6px 0;font-size:15px;line-height:1.65;position:relative}
+.tl li::after{content:"";position:absolute;left:43px;top:14px;width:7px;height:7px;border-radius:50%;background:var(--silk);border:1.5px solid var(--ink-2)}
+.tl li.w::after{background:var(--zhu);border-color:var(--zhu)}
+.tl .y{font-variant-numeric:tabular-nums;color:var(--ink-3);font-size:13px;padding-top:2px}
+.dfb{display:flex;flex-direction:column;align-items:center;gap:14px}
+.dfb-text{writing-mode:vertical-rl;font-family:var(--f-kai);font-size:clamp(22px,2.6vw,27px);line-height:1.75;letter-spacing:.1em;max-height:420px;margin:0 auto}
+.dfb-text span{display:block}
+.dfb-pre{font-size:13px;color:var(--ink-3);line-height:1.7}
+.chibi{margin-top:22px;font-size:14px;color:var(--ink-2)}
+
+/* sources */
+.src{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:26px}
+@media (max-width:820px){.src{grid-template-columns:1fr}}
+.src ul{margin:0;padding-left:1.1em;font-size:15px;line-height:1.75;color:var(--ink-2)}
+.src li{margin-bottom:8px}
+.src h3{font-size:16px;font-weight:600;margin-bottom:10px}
+.verify{font-size:15px;line-height:1.75;color:var(--ink-2);margin-bottom:22px}
+footer{padding-block:28px 48px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-3)}
+
+[data-en-only]{display:none}
+html[lang="en"] [data-en-only]{display:block}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="bar"><div class="bar-in">
+  <a class="brand" href="#top"><span class="seal seal-mini" aria-hidden="true"><i>东坡</i><i>居士</i></span><span>苏东坡的一生</span></a>
+  <nav class="tabs" id="tabs" aria-label="目录"></nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" id="lang-zh" data-lang="zh">中</button><button type="button" id="lang-en" data-lang="en">EN</button>
+  </div>
+</div></header>
+
+<div class="shell" id="top">
+<main>
+  <section class="hero" id="hero">
+    <div class="ridges" aria-hidden="true"><svg id="ridges" viewBox="0 0 1200 150" preserveAspectRatio="none"></svg></div>
+    <div>
+      <div class="eyebrow" data-i="hero_eyebrow"></div>
+      <h1 id="h1"></h1>
+      <p class="lede" data-i="hero_lede"></p>
+      <div class="places" id="hero-seals"></div>
+      <p class="hint" data-i="hero_hint"></p>
+      <button class="cta" type="button" id="cta"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span data-i="hero_cta"></span></button>
+    </div>
+    <div class="poem-box">
+      <p class="poem" id="poem" lang="zh"></p>
+      <p class="poem-cap" data-i="hero_poem_caption"></p>
+      <p class="gloss" data-en-only id="poem-gloss"></p>
+    </div>
+  </section>
+
+  <section id="route">
+    <div class="sec-h"><h2 data-i="route_title"></h2></div>
+    <p class="lede" data-i="route_lede"></p>
+    <div class="stats">
+      <div class="stat"><b class="num" id="st-km"></b><span data-i="route_stat_km"></span></div>
+      <div class="stat"><b class="num" id="st-pl"></b><span data-i="route_stat_places"></span></div>
+      <div class="stat"><b class="num" id="st-n"></b><span data-i="route_stat_stops"></span></div>
+    </div>
+    <div class="atlas">
+      <div>
+        <div class="map-wrap"><svg class="map-svg" id="map" role="img" aria-label="苏轼行迹地图"></svg></div>
+        <div class="ctrl">
+          <button class="btn" type="button" id="prev" aria-label="prev"><span data-i="route_prev"></span></button>
+          <button class="btn primary" type="button" id="play"><span id="play-l"></span></button>
+          <button class="btn" type="button" id="next"><span data-i="route_next"></span></button>
+          <input class="scrub" type="range" id="scrub" min="0" max="23" step="1" value="0" aria-label="站点">
+        </div>
+        <div class="legend" id="legend"></div>
+        <p class="map-note" data-i="map_note"></p>
+      </div>
+      <article class="card" id="card" aria-live="polite"></article>
+    </div>
+  </section>
+
+  <section id="curve">
+    <div class="sec-h"><h2 data-i="curve_title"></h2></div>
+    <p class="lede" data-i="curve_lede"></p>
+    <div class="curve-wrap"><svg class="curve-svg" id="cv" role="img" aria-label="仕途起落图"></svg></div>
+    <p class="hint2" data-i="curve_hint"></p>
+    <div class="wdetail" id="wdetail"></div>
+    <div class="insight"><p id="insight"></p><small data-i="curve_caveat"></small></div>
+  </section>
+
+  <section id="huangzhou">
+    <div class="sec-h"><h2 data-i="huang_title"></h2></div>
+    <p class="lede" data-i="huang_lede"></p>
+    <div class="hz-grid">
+      <div class="panel">
+        <h3 data-i="huang_name_head"></h3>
+        <div class="dongpo">
+          <div>
+            <div class="dongpo-big" lang="zh">东坡</div>
+            <span class="seal" aria-hidden="true"><i>东坡</i><i>居士</i></span>
+          </div>
+          <p data-i="huang_name_body"></p>
+        </div>
+      </div>
+      <div class="panel budget">
+        <h3 data-i="huang_budget_head"></h3>
+        <p data-i="huang_budget_body"></p>
+        <svg id="beam" viewBox="0 0 600 190" role="img" aria-label="梁上三十块钱"></svg>
+        <div class="math" data-i="budget_math"></div>
+        <div class="budget-row">
+          <button class="btn primary" type="button" id="take"><span data-i="huang_budget_btn"></span></button>
+          <button class="btn" type="button" id="reset"><span data-i="huang_budget_reset"></span></button>
+          <span class="count" id="bcount" aria-live="polite"></span>
+        </div>
+        <div class="quote"><span lang="zh" id="bquote"></span><p class="gloss" data-en-only id="bquote-gloss"></p><cite id="bsrc"></cite></div>
+      </div>
+    </div>
+    <div class="hz-grid2">
+      <div class="panel">
+        <h3 data-i="huang_tl_head"></h3>
+        <ol class="tl" id="tl"></ol>
+      </div>
+      <div class="panel">
+        <h3 data-i="huang_poem_head"></h3>
+        <div class="dfb">
+          <p class="dfb-pre" lang="zh" id="dfb-pre"></p>
+          <p class="dfb-text" lang="zh" id="dfb"></p>
+          <p class="gloss" data-en-only id="dfb-gloss"></p>
+        </div>
+      </div>
+    </div>
+    <p class="chibi" data-i="huang_chibi"></p>
+  </section>
+
+  <section id="sources">
+    <div class="sec-h"><h2 data-i="src_title"></h2></div>
+    <p class="lede" data-i="src_lede"></p>
+    <div class="src">
+      <div><ul id="conv"></ul></div>
+      <div>
+        <h3 data-i="src_verify_head"></h3>
+        <p class="verify" data-i="src_verify"></p>
+        <h3 data-i="src_books_head"></h3>
+        <ul id="books"></ul>
+      </div>
+    </div>
+  </section>
+  <footer data-i="footer"></footer>
+</main>
+<nav class="toc" aria-label="目录"><p class="toc-k" id="toc-k">目录</p><ol id="toc"></ol></nav>
+</div>
+
+<script>
+const D = {"ui":{"toc_zh":["开篇","一生行迹","仕途起落","黄州四年","数据出处"],"toc_en":["Opening","Journey","Career","Huangzhou","Sources"],"hero_eyebrow_zh":"1037年至1101年苏轼生平与行迹图谱","hero_eyebrow_en":"Life and Travels of Su Shi, 1037–1101","hero_title_en":"The Life of Su Dongpo","hero_lede_zh":"1101年五月，苏轼北归途经镇江金山寺，在李公麟旧日为他所绘的画像上题下这四句诗。他曾官至翰林学士和礼部尚书，回顾平生功业时，留下的地名只有黄州、惠州、儋州三处贬所。下面从他一生的行迹、仕途起落与黄州四年展开讲述。","hero_lede_en":"In the fifth lunar month of 1101, on his journey north after a pardon, Su Shi saw an old portrait of himself painted by Li Gonglin at Jinshan Temple in Zhenjiang and inscribed these four lines. Having risen as high as Hanlin Academician and Minister of Rites, he summed up his life's achievements not with official titles, but with three places of banishment: Huangzhou, Huizhou, and Danzhou. What follows traces his travels, official ups and downs, and four years in Huangzhou.","hero_poem_caption_zh":"《自题金山画像》，1101年五月题于镇江金山寺","hero_poem_caption_en":"Self-Inscribed Portrait at Jinshan, written at Jinshan Temple, Zhenjiang, fifth lunar month of 1101","hero_poem_gloss_en":"My heart is like wood already turned to ash,\nMy body like a boat cast loose from its mooring.\nAsk what my life's achievements were:\nHuangzhou, Huizhou, and Danzhou.","hero_hint_zh":"点击黄州、惠州、儋州印章，跳转至地图对应站点","hero_hint_en":"Click the Huangzhou, Huizhou, or Danzhou seals to jump to their stops on the map","route_title_zh":"一生行迹","route_title_en":"A Lifetime of Travels","route_lede_zh":"从1056年出川赴京应试，到1101年病逝常州，苏轼四十五年间走过二十四个主要站点。新旧党争推动他不断调任与贬谪，足迹北到定州、登州，南抵海南儋州。","route_lede_en":"From leaving Sichuan for the capital examinations in 1056 to his death in Changzhou in 1101, Su Shi passed through 24 major stops over 45 years. Factional shifts between reformers and conservatives kept him moving across the empire, from Dingzhou and Dengzhou in the north to Danzhou on Hainan Island.","route_stat_km_zh":"累计直线行程公里数","route_stat_km_en":"Approx. Straight-Line Distance (km)","route_stat_places_zh":"停驻城市","route_stat_places_en":"Distinct Cities","route_stat_stops_zh":"主要停驻站点","route_stat_stops_en":"Major Stops","route_play_zh":"播放路线","route_play_en":"Play","route_pause_zh":"暂停","route_pause_en":"Pause","route_prev_zh":"上一站","route_prev_en":"Previous","route_next_zh":"下一站","route_next_en":"Next","route_office_zh":"官职","route_office_en":"Office","route_age_zh":"虚岁","route_age_en":"Age (Sui)","curve_title_zh":"仕途起落","curve_title_en":"Rise and Fall in Office","curve_lede_zh":"1061年入仕至1101年去世，四十年间苏轼的官阶在六个层级间剧烈摆动。折线上方的印章标出了十六篇名篇的写作年份。","curve_lede_en":"From entering official service in 1061 to his death in 1101, Su Shi's rank swung sharply across six tiers over forty years. The seals above the curve mark the years when sixteen well-known works were written.","curve_tiers_zh":["中枢","京官","知州","副职或闲职","贬谪安置","下狱"],"curve_tiers_en":["High Court","Capital Post","Prefect","Deputy / Sinecure","Banished","Imprisoned"],"curve_gap_zh":"丁忧守丧空档","curve_gap_en":"Mourning Leave","curve_works_zh":"名篇写作年份","curve_works_en":"Notable Works","curve_insight_zh":"这 {m} 篇名篇中，有 {n} 篇写于贬谪安置期间。按年份累计，贬谪安置大约只占他四十年仕途的 {p}，却占了这批代表作的大半。","curve_insight_en":"Of these {m} works, {n} were written while he was banished. Banishment accounts for roughly {p} of his forty-year official career, yet produced more than half of these pieces.","curve_caveat_zh":"此处仅选取最常被引用的十六篇代表作标示年代，并非苏轼全部诗文的统计。","curve_caveat_en":"This timeline plots only sixteen frequently cited works, not a complete count of Su Shi's writings.","huang_title_zh":"黄州四年","huang_title_en":"Four Years in Huangzhou","huang_lede_zh":"1080年二月，苏轼因乌台诗案出狱后贬到黄州，名义上是团练副使，实则不得签书公事，也断了朝廷俸禄。他在黄州住了四年，自己开荒种地，在江边先后写下前后《赤壁赋》《定风波》和《黄州寒食诗帖》等名篇。","huang_lede_en":"In the second lunar month of 1080, after his release from the Censorate prison in the Crow Terrace Poetry Trial, Su Shi was banished to Huangzhou. Holding only a nominal title with no authority to sign official papers and no regular salary, he lived there for four years, farmed waste land, and wrote works including the two Rhapsodies on Red Cliff, Calming the Waves, and the Cold Food Observance Scroll.","huang_name_head_zh":"东坡居士的由来","huang_name_head_en":"How Dongpo Got His Name","huang_name_body_zh":"1081年，友人马正卿替苏轼申请到黄州城东一片荒废的旧营地，面积约数十亩。苏轼亲自开垦耕种，这片地名叫东坡。1082年二月，他在东坡筑起雪堂，自号东坡居士，苏东坡这个名字由此而来。","huang_name_body_en":"In 1081, Su Shi's friend Ma Zhengqing secured for him a few dozen mu of abandoned military camp land east of Huangzhou. Su Shi cleared and farmed the plot himself; the place was called Dongpo, meaning Eastern Slope. In the second lunar month of 1082, he built Snow Hall there and took the courtesy name Layman of Dongpo, the origin of the name Su Dongpo.","huang_budget_head_zh":"梁上吊钱","huang_budget_head_en":"Cash Hanging from the Rafter","huang_budget_body_zh":"初到黄州断了俸禄，家中人口又多。苏轼每月初取出四千五百钱分成三十块挂在屋梁上，每天天亮用画叉挑下一块，日用限在一百五十钱以内，省下的存进大竹筒待客。","huang_budget_body_en":"Cut off from his salary with a large household to feed, Su Shi took 4,500 cash at the start of each month, divided it into 30 bundles, and hung them from a roof beam. Each dawn he hooked down one bundle with a picture fork—150 cash for the day—and saved any leftover coins in a bamboo tube for guests.","huang_budget_btn_zh":"天亮挑下一块","huang_budget_btn_en":"Hook Down Today's Bundle","huang_budget_reset_zh":"月初重挂三十块","huang_budget_reset_en":"Reset Month","huang_budget_day_zh":"第 {d} 天","huang_budget_day_en":"Day {d}","huang_budget_quote_gloss_en":"When I first arrived in Huangzhou, my grain stipend was cut off and my household was large, which worried me in private. So I forced myself to be frugal, keeping daily expenses under one hundred and fifty cash. On the first of each month, I take four thousand five hundred cash, divide it into thirty bundles, and hang them on a roof beam. At dawn I take a picture fork to hook down one bundle, then hide the fork away, and store whatever goes unspent in a large bamboo tube to entertain guests.","huang_tl_head_zh":"黄州编年","huang_tl_head_en":"Huangzhou Timeline","huang_tl_en":["Arrived in Huangzhou on the first day of the second lunar month; lodged at Dinghui Temple.","Moved to Lingao Pavilion by the river; began hanging 4,500 cash divided into 30 bundles from the roof beam each month.","Friend Ma Zhengqing obtained a few dozen mu of abandoned military camp land east of town; Su Shi cleared and farmed it, a site named Dongpo.","Built Snow Hall at Dongpo and took the courtesy name Layman of Dongpo.","Caught in rain on the road to Shahu on the seventh day of the third lunar month; wrote Calming the Waves.","Wrote Two Cold Food Observance Poems at Huangzhou during the Cold Food Festival; the manuscript became the Cold Food Observance Calligraphic Scroll.","Boated at Red Cliff on the night after the full moon in the seventh lunar month and wrote the First Rhapsody on Red Cliff; around the same time wrote Memories of Red Cliff.","Visited Red Cliff again on the full moon of the tenth lunar month and wrote the Second Rhapsody on Red Cliff.","Visited Zhang Huaimin on the night of the twelfth day of the tenth lunar month and wrote Night Walk at Chengtian Temple.","Transferred to Ruzhou and left Huangzhou."],"huang_poem_head_zh":"《定风波》","huang_poem_head_en":"Calming the Waves","huang_poem_gloss_en":"Pay no mind to the rain piercing the woods and beating the leaves; why not chant and whistle as we walk slowly on?\nA bamboo staff and straw sandals feel lighter than a horse—who is afraid?\nIn one straw rain-cloak, I leave my whole life to the mist and rain.\nA sharp spring breeze sobers me from wine, a slight chill;\nYet the slanting sun over the hilltops comes out to meet us.\nLooking back at the bleak, windswept path we walked, I head home—\nNeither wind and rain, nor clear sky.","huang_chibi_zh":"黄州赤壁并非三国赤壁之战的战场，苏轼在《念奴娇》里也只写了“人道是，三国周郎赤壁”。","huang_chibi_en":"The Red Cliff at Huangzhou was not the site of the Three Kingdoms Battle of Red Cliffs; in his Niannu Jiao, Su Shi himself only wrote, “People say this is Zhou Yu’s Red Cliff of the Three Kingdoms.”","src_title_zh":"数据口径与出处","src_title_en":"Methods and Sources","src_lede_zh":"本版为演示版本，仅就部分生卒与关键史实日期及《答秦太虚书》原文对照网络资料做了核对，其余站点日期、官职和诗文按通行本整理，尚未对照年谱逐条核实，所列六种参考书目也未直接引用原文。","src_lede_en":"This is a demo edition: only select biographical dates, key events, and the quoted Letter to Qin Taixu have been checked against online sources, while the remaining dates, official titles, and works follow standard editions without line-by-line verification against chronological biographies or direct quotation from the six reference books listed here.","src_conv_zh":["虚岁计算：以公历年减去 1035。苏轼生于景祐三年十二月十九日，合公历 1037 年 1 月 8 日，按农历年计虚岁，卒年虚岁六十六。","年份与月份：年份一律采公历，年内月份多依史料用农历，换算到时间轴时以小数近似，误差在一两个月以内。","地点坐标：地图上的站点与途经地坐标均取自现代地级市或县城位置。","地图上各站之间的途经地，根据常见记载拼出示意路线，未逐段考证。行程公里数按这些途经地逐段直线连线累计，实际水陆路程更长。"],"src_conv_en":["Age (Sui): Calculated as Gregorian year minus 1035. Born on the nineteenth day of the twelfth lunar month in Jingyou year 3 (January 8, 1037), Su Shi was 66 sui by traditional lunar reckoning at his death.","Dates: Years are given in the Gregorian calendar; months within a year mostly follow the lunar calendar of historical sources and are mapped onto the timeline as decimal approximations, within one to two months.","Coordinates: Map coordinates for stops and waypoints use the locations of present-day prefecture-level cities or county seats.","Waypoints between stops on the map form an illustrative route pieced together from common records and have not been verified segment by segment. Mileage totals sum the straight-line distances between those waypoints; actual travel by land and water was longer."],"src_books_en":["Kong Fanli, Chronological Biography of Su Shi (Su Shi Nianpu), Zhonghua Book Company","Lin Yutang, The Gay Genius: The Life and Times of Su Tungpo (1947)","Li Yibing, A New Biography of Su Dongpo (Su Dongpo Xinzhuan)","Wang Shuizhao and Cui Ming, Biography of Su Shi (Su Shi Zhuan)","History of Song (Songshi), Biography of Su Shi","Collected works of Su Shi: Collected Poems, Collected Prose, and Dongpo Yuefu"],"footer_zh":"此为《苏东坡的一生》第一版演示，后续将持续补充更多行迹站点与诗文条目。","footer_en":"First demonstration edition of The Life of Su Dongpo; additional stops and writings will be added in future updates.","route_via_zh":"途经","route_via_en":"Via","route_time_zh":"时间","route_time_en":"Time","route_station_n_zh":"第 {i} 站，共 {n} 站","route_station_n_en":"Stop {i} of {n}","route_works_zh":"此段名篇","route_works_en":"Works from This Leg","curve_axis_zh":"公历年份","curve_axis_en":"Year (CE)","curve_hint_zh":"点击折线上方印章查看名句","curve_hint_en":"Click a seal above the line to read a famous quote","huang_budget_left_zh":"梁上还剩 {r} 块","huang_budget_left_en":"{r} left on the beam","huang_budget_done_zh":"三十块已挑完，本月用度尽了。","huang_budget_done_en":"All thirty taken; this month's budget is spent.","map_note_zh":"海岸线与河道按今日大致走向绘制，仅作示意；长江与运河是他往来最常走的水路。","map_note_en":"Coastlines and rivers follow modern courses for illustration only; the Yangtze and the Grand Canal were his main travel routes.","hero_cta_zh":"从眉山出发","hero_cta_en":"Start from Meishan","route_legend_pre_zh":"入仕前行程","route_legend_pre_en":"Pre-office travels","budget_math_zh":"4500 钱 ÷ 30 块 = 每天 150 钱","budget_math_en":"4500 cash ÷ 30 bundles = 150 cash/day","huang_tl_zh":["二月一日抵达黄州，寓居定惠院。","迁居江边临皋亭，每月初取四千五百钱分作三十块挂在梁上。","友人马正卿替他请得城东数十亩荒废旧营地，亲自开垦，地名东坡。","在东坡筑起雪堂，自号东坡居士。","三月七日在沙湖道中遇雨，写下《定风波》。","寒食节写《黄州寒食诗二首》，墨迹正是《黄州寒食诗帖》。","七月既望夜游赤壁，写下《赤壁赋》，同期写成《念奴娇·赤壁怀古》。","十月之望再游赤壁，写下《后赤壁赋》。","十月十二日夜访张怀民，写下《记承天寺夜游》。","量移前往汝州，动身离开黄州。"],"src_verify_head_zh":"核对清单","src_verify_head_en":"Verification Checklist","src_verify_zh":"本版对照网络资料核对过的条目包括：1037年1月8日生与1101年七月二十八日卒于常州的生卒日期，乌台诗案的被捕与下狱日期，到黄州的时间，离黄州后游庐山及在金陵见王安石，雪堂建于1082年，以及维基文库《东坡全集》本《答秦太虚书》原文。其余各站的日期、官职和诗文均按通行本整理，尚未逐条对照年谱。","src_verify_en":"Entries verified against online sources in this edition are: birth and death dates, January 8, 1037 and the twenty-eighth day of the seventh lunar month in 1101 in Changzhou; the arrest and imprisonment dates of the Crow Terrace Poetry Trial; the arrival date in Huangzhou; the post-Huangzhou visit to Mount Lu and meeting with Wang Anshi in Jinling; the 1082 construction of Snow Hall; and the text of the Letter to Qin Taixu from the Wikisource Dongpo Quanji edition. Dates, official titles, and literary works for all other stops are compiled from standard editions and have not yet been checked entry by entry against chronological biographies.","src_books_head_zh":"待核对参考书目六种","src_books_head_en":"Six Reference Works for Full Verification","budget_source_zh":"苏轼《答秦太虚书》，1080年，维基文库《东坡全集》本","budget_source_en":"Su Shi, Letter to Qin Taixu, 1080, Wikisource Dongpo Quanji edition","toc_head_zh":"目录","toc_head_en":"Contents"},"copy":{"stations":{"s01":{"zh_title":"眉山早年与出川","zh_body":"景祐三年十二月十九日，即公历1037年1月8日，苏轼生于眉州眉山，父亲苏洵，弟弟苏辙。苏轼在眉山度过早年时光，1056年随父亲与弟弟出川，启程前往东京开封府应试。","en_place":"Meishan, Sichuan","en_title":"Birth in Meishan and Departure","en_body":"Born on January 8, 1037 (nineteenth day of the twelfth lunar month, Jingyou year 3) in Meishan, Sichuan, Su Shi grew up with his father Su Xun and younger brother Su Zhe. In 1056, the three left Sichuan together to sit for the capital examinations."},"s02":{"zh_title":"嘉祐二年进士及第","zh_body":"经成都、剑门、汉中、长安、洛阳北上后，苏轼抵达东京开封府。1057年即嘉祐二年，苏轼考中进士，当届主考官是欧阳修。同年四月，母亲程夫人在眉山去世，苏轼与弟弟动身回乡守丧。","en_place":"Bianjing (Kaifeng)","en_title":"Passing the Metropolitan Exam","en_body":"Traveling north via Chengdu, Jianmen, Hanzhong, Chang'an, and Luoyang, Su Shi reached Bianjing (Kaifeng). In 1057, he passed the metropolitan jinshi examination under chief examiner Ouyang Xiu. That fourth lunar month, his mother Lady Cheng died at home, and the brothers returned to Sichuan for mourning."},"s03":{"zh_title":"返乡守丧与东下","zh_body":"苏轼在眉山家中为母亲程夫人守丧。1059年丧期届满后，全家乘船离开故乡，沿岷江顺流转入长江东下，穿过三峡抵达江陵，再改走陆路经襄阳、邓州北上进京。","en_place":"Meishan, Sichuan","en_title":"Mourning and River Journey","en_body":"Su Shi observed mourning at home in Meishan for his mother. When the mourning period ended in 1059, the family sailed down the Min River into the Yangtze, passed through the Three Gorges to Jiangling, and continued overland north toward the capital."},"s04":{"zh_title":"制科中第初入仕途","zh_body":"经乐山、宜宾、重庆、奉节顺江出峡，再由江陵、襄阳、邓州北上，苏轼回到东京开封府。1061年他参加制科考试，考入第三等，朝廷授任他为凤翔府签判，苏轼由此正式入仕。","en_place":"Bianjing (Kaifeng)","en_title":"Special Exam and First Post","en_body":"After sailing past Leshan, Yibin, Chongqing, and Fengjie and traveling overland through Jiangling, Xiangyang, and Dengzhou, Su Shi returned to Bianjing (Kaifeng). In 1061 he passed the special decree examination in the third rank and was appointed Assistant Magistrate of Fengxiang, beginning his official career."},"s05":{"zh_title":"初任凤翔府签判","zh_body":"苏轼经洛阳、长安抵达凤翔府，任签书凤翔府节度判官厅公事。这是他第一个官职，属于地方副职。赴任途中他写下《和子由渑池怀旧》，内有人生到处知何似，应似飞鸿踏雪泥之句。","en_place":"Fengxiang, Shaanxi","en_title":"First Post in Fengxiang","en_body":"Su Shi traveled through Luoyang and Chang'an to take up his first official post, Assistant Magistrate of Fengxiang Prefecture, a local deputy role. On the way he wrote Replying to Ziyou's Poem on Mianchi, with the lines comparing a life of wandering to a wild swan's footprints in melting snow."},"s06":{"zh_title":"还朝任职连遭家丧","zh_body":"苏轼回到东京开封府，先后任判登闻鼓院、直史馆。1065年妻子王弗去世，年仅二十七岁。次年即1066年，父亲苏洵也在京病逝，苏轼与弟弟苏辙扶柩经水路返回四川。","en_place":"Bianjing (Kaifeng)","en_title":"Capital Return and Bereavements","en_body":"Returning to Bianjing (Kaifeng), Su Shi served at the Public Petitioners' Drum Office and in the Historiography Institute. His wife Wang Fu died in 1065 at twenty-seven. When his father Su Xun died in 1066, Su Shi and Su Zhe escorted the coffin back to Sichuan by river."},"s07":{"zh_title":"眉山丁忧永别故乡","zh_body":"兄弟二人扶柩经宿州、泗州、扬州入长江，逆流回到眉山为父亲苏洵守丧。1068年，苏轼续娶王闰之。同年年底他再度离开眉山，这一走便终生未再回过故乡。","en_place":"Meishan, Sichuan","en_title":"Mourning and Final Farewell","en_body":"After escorting his father's coffin by canal and up the Yangtze back to Meishan, Su Shi observed the mourning period at home. In 1068 he married Wang Runzhi. At the end of that year he left Meishan and never returned to his native place again."},"s08":{"zh_title":"论新法不便请外放","zh_body":"1069年苏轼经川陕陆路回到东京开封府，出任判官告院。当时王安石变法开始，苏轼上书谈论新法不便，在朝中受到排挤，于1071年自请外放离开京城。","en_place":"Bianjing (Kaifeng)","en_title":"Opposing the New Policies","en_body":"Back in Bianjing (Kaifeng) in 1069, Su Shi headed the Bureau of Appointments. As Wang Anshi launched his New Policies reforms, Su Shi submitted memorials arguing against their drawbacks; facing political pressure at court, he requested a provincial posting in 1071."},"s09":{"zh_title":"初到杭州任通判","zh_body":"1071年底，苏轼经陈州、颍州、扬州、苏州等地南下，第一次来到杭州，出任杭州通判，担任一州副长官。在任期间，他写下《饮湖上初晴后雨》，诗中把西湖比作西子。","en_place":"Hangzhou, Zhejiang","en_title":"First Posting in Hangzhou","en_body":"Arriving in late 1071 via Chenzhou, Yingzhou, Yangzhou, and Suzhou, Su Shi came to Hangzhou for the first time as Vice-Prefect. During this term he wrote Drinking on the Lake in Clear Weather and Rain, comparing West Lake to the ancient beauty Xizi."},"s10":{"zh_title":"知密州写三首名篇","zh_body":"1074年底，苏轼出任知密州，这是他第一次做一州长官。1075年正月他写《江城子·乙卯正月二十日夜记梦》悼念亡妻王弗，冬天写《江城子·密州出猎》，1076年中秋又写《水调歌头》寄给苏辙。","en_place":"Mizhou (Zhucheng, Shandong)","en_title":"Prefect of Mizhou","en_body":"In late 1074 Su Shi became Prefect of Mizhou, his first post as head of a prefecture. In the first lunar month of 1075 he wrote a dream-elegy to his late wife Wang Fu and that winter wrote Hunting at Mizhou; at Mid-Autumn 1076 he sent Water Melody to Su Zhe."},"s11":{"zh_title":"知徐州率众抗洪","zh_body":"1077年苏轼经济南改任知徐州。当年秋天黄河决口，洪水围城，苏轼在城墙上搭棚居住，过家门而不入，率众筑堤，徐州城得以保全。1078年他在城东门修筑黄楼。","en_place":"Xuzhou, Jiangsu","en_title":"Flood Defense in Xuzhou","en_body":"In 1077 Su Shi moved via Jinan to serve as Prefect of Xuzhou. When the Yellow River breached its banks that autumn and surrounded the city, he camped on the city wall, passed his own door without entering, and led the defense until the dikes held. The next year he built the Yellow Tower at the east gate."},"s12":{"zh_title":"赴湖州任上被捕","zh_body":"1079年苏轼改知湖州，到任只有约三个月。当年七月二十八日，他在湖州任上被捕，随即押解进京。此前御史从他的诗文里摘取字句，指控他借诗文讥讽朝政。","en_place":"Huzhou, Zhejiang","en_title":"Arrested in Huzhou","en_body":"In 1079 Su Shi was transferred to serve as Prefect of Huzhou, where he stayed only about three months. On the twenty-eighth day of the seventh lunar month, he was arrested and escorted to the capital after censors excerpted lines from his poems and prose as satire against the court."},"s13":{"zh_title":"乌台诗案下狱百日","zh_body":"1079年八月十八日，苏轼被押回东京开封府并关进御史台狱，接受审讯一百多天。十二月二十八日全案结案，苏轼出狱并被贬往黄州。御史台又称乌台，这桩案件史称乌台诗案。","en_place":"Bianjing (Kaifeng)","en_title":"Crow Terrace Poetry Trial","en_body":"Brought back to Bianjing (Kaifeng), Su Shi was confined in the Censorate prison on the eighteenth day of the eighth lunar month and interrogated for over a hundred days. On the twenty-eighth day of the twelfth lunar month, he was released and banished to Huangzhou in what became known as the Crow Terrace Poetry Trial."},"s14":{"zh_title":"贬谪黄州号东坡","zh_body":"1080年二月一日苏轼以黄州团练副使安置，先住定惠院，后迁临皋亭。1081年马正卿请得城东旧营地，亲自开垦，地名东坡。1082年二月筑雪堂，自号东坡居士，同年写出前后《赤壁赋》《念奴娇·赤壁怀古》《定风波》《黄州寒食诗帖》。","en_place":"Huangzhou (Huanggang, Hubei)","en_title":"Banishment to Huangzhou","en_body":"Su Shi arrived in Huangzhou on the first day of the second lunar month in 1080, placed under local confinement as deputy militia commissioner, living first at Dinghui Monastery before moving to Lingao Pavilion. In 1081 his friend Ma Zhengqing obtained an old garrison plot east of town, which Su Shi cleared and farmed himself; the site was named Dongpo, the Eastern Slope. In the second lunar month of 1082 he built Snow Hall there and adopted the sobriquet Dongpo Jushi. That year he wrote the Former and Latter Rhapsodies on Red Cliff, Niannu Jiao: Memories of Red Cliff, Calming the Winds and Waves, and the Cold Food Festival Poems."},"s15":{"zh_title":"东下金陵会王安石","zh_body":"苏轼改授汝州团练副使，四月离开黄州沿江东下，途经九江、庐山时写下《题西林壁》。七月他在金陵见到退居钟山的王安石，两人一同谈诗说佛。随后苏轼上表请求在常州居住。","en_place":"Jinling (Nanjing, Jiangsu)","en_title":"Meeting Wang Anshi in Jinling","en_body":"Reassigned as Deputy Militia Commander of Ruzhou, Su Shi left Huangzhou downstream in the fourth lunar month, writing Written on the Wall of West Forest Temple while visiting Mount Lu. In the seventh lunar month he met the retired Wang Anshi in Jinling (Nanjing) to discuss poetry and Buddhism, then petitioned to reside in Changzhou."},"s16":{"zh_title":"知登州五日召还","zh_body":"1085年神宗去世，高太后听政，旧党人物陆续回朝。苏轼获准在常州居住后不久，朝廷起用他担任知登州，但他北上到任仅仅五天，便再次奉诏被召回京城。","en_place":"Dengzhou (Penglai, Shandong)","en_title":"Five Days as Prefect of Dengzhou","en_body":"In 1085 Emperor Shenzong died and Empress Dowager Gao took the regency, bringing the conservative faction back to court. Soon after receiving permission to settle in Changzhou, Su Shi was appointed Prefect of Dengzhou, only to be summoned back to the capital five days after taking office."},"s17":{"zh_title":"重返中枢任翰林","zh_body":"回京后苏轼在一年多里连升数级，1086年出任翰林学士知制诰，替皇帝起草诏令。然而他反对司马光全盘废除免役法，与旧党同僚也产生了冲突，只得再次请求外放。","en_place":"Bianjing (Kaifeng)","en_title":"Hanlin Academician at Court","en_body":"Back in Bianjing (Kaifeng), Su Shi rose several ranks within little over a year, becoming Hanlin Academician in 1086 to draft imperial edicts. Because he opposed Sima Guang's wholesale abolition of the Hired Service Act, he clashed with his own conservative colleagues and again requested a provincial post."},"s18":{"zh_title":"再赴杭州筑苏堤","zh_body":"1089年苏轼第二次来到杭州，这次出任知杭州，成为一州长官。1090年他主持疏浚西湖，并用湖中挖出的葑泥修筑起一道横贯湖面的长堤，后人将这道堤岸称为苏堤。","en_place":"Hangzhou, Zhejiang","en_title":"Second Term in Hangzhou","en_body":"In 1089 Su Shi returned to Hangzhou, this time as Prefect. In 1090 he organized the dredging of West Lake and used the cleared silt and water-grass mats to build a long causeway across the lake, later named Su Causeway."},"s19":{"zh_title":"短暂回朝连知两州","zh_body":"1091年苏轼先被召回东京开封府，担任翰林学士承旨，几个月后即外放知颍州。1092年他改任知扬州，在一年多时间里历经召还与两度出守地方。","en_place":"Yangzhou, Jiangsu","en_title":"Posting to Yingzhou and Yangzhou","en_body":"Recalled briefly to the capital in 1091 as Senior Hanlin Academician, Su Shi was sent out again after a few months to serve as Prefect of Yingzhou, and then transferred in 1092 to become Prefect of Yangzhou."},"s20":{"zh_title":"官至尚书政局再变","zh_body":"1092年苏轼奉召回京，出任兵部尚书，不久改任礼部尚书，这是他一生官位的最高点。1093年妻子王闰之病逝，同年高太后去世，朝中政局随之再度改变。","en_place":"Bianjing (Kaifeng)","en_title":"Minister of War and Rites","en_body":"Recalled to Bianjing (Kaifeng) in 1092, Su Shi served as Minister of War and soon after as Minister of Rites, the highest offices of his career. In 1093 his second wife Wang Runzhi died, followed by Empress Dowager Gao, shifting power at court once more."},"s21":{"zh_title":"知定州后遭贬南行","zh_body":"1093年苏轼经大名、真定出任知定州，在北方边郡整顿军纪。1094年哲宗亲政，新党重新掌权，苏轼随后遭到贬谪，启程离开北方。","en_place":"Dingzhou, Hebei","en_title":"Frontier Post in Dingzhou","en_body":"Sent north via Daming and Zhending to serve as Prefect of Dingzhou in 1093, Su Shi tightened military discipline on the northern frontier. In 1094 Emperor Zhezong assumed personal rule, the reform faction returned to power, and Su Shi was banished."},"s22":{"zh_title":"翻越大庾岭贬惠州","zh_body":"1094年苏轼先贬英州，途中再贬为宁远军节度副使、惠州安置，经九江、虔州翻越大庾岭进入岭南。1096年侍妾王朝云在惠州去世，年三十四。在惠州期间写下《惠州一绝》。","en_place":"Huizhou, Guangdong","en_title":"Across Dayu Pass to Huizhou","en_body":"First demoted toward Yingzhou and then reassigned en route to Huizhou, Su Shi crossed Dayu Pass into Lingnan via Jiujiang and Qianzhou. In 1096 his companion Wang Zhaoyun died in Huizhou at thirty-four. There he wrote the Quatrain in Huizhou."},"s23":{"zh_title":"渡海赴儋州与弟别","zh_body":"1097年苏轼虚岁六十二，幼子苏过随行，任琼州别驾、昌化军安置。途中在藤州与苏辙相遇，同行至雷州后分别，这是兄弟最后一面。他在儋州办学讲书，1100年徽宗即位遇赦，六月二十日夜渡海北归。","en_place":"Danzhou, Hainan","en_title":"Exile Across the Sea to Danzhou","en_body":"At sixty-two sui in 1097, Su Shi crossed the sea to Danzhou with his youngest son Su Guo. On the way he met Su Zhe in Tengzhou and traveled with him to Leizhou before their final parting. He taught and opened a school in Danzhou until Emperor Huizong's accession in 1100 brought a pardon, and he crossed back north by night on the twentieth of the sixth lunar month."},"s24":{"zh_title":"金山题像常州病逝","zh_body":"北归复朝奉郎、提举成都玉局观。1101年五月，苏轼行经镇江金山寺，见到李公麟早年为他所绘的画像，写下《自题金山画像》。同年七月二十八日，苏轼在常州去世，虚岁六十六。","en_place":"Changzhou, Jiangsu","en_title":"Jinshan Portrait and Death in Changzhou","en_body":"Restored as Court Gentleman for Ceremonial Service and Superintendent of the Chengdu Yuju Abbey on his return north, Su Shi saw Li Gonglin's old portrait of him at Jinshan Temple in Zhenjiang in the fifth lunar month of 1101 and inscribed his self-portrait poem. On the twenty-eighth day of the seventh lunar month, he died in Changzhou at sixty-six sui."}},"works":{"w01":{"en_title":"Replying to Ziyou's Poem on Mianchi","en_gloss":"What is a person's wandering life like? Like a wild swan leaving footprints on melting snow."},"w02":{"en_title":"Drinking on the Lake in Clear Weather and Rain","en_gloss":"West Lake is like the ancient beauty Xizi, becoming in either light powder or heavy makeup."},"w03":{"en_title":"River Town: Dreaming on the Night of the Twentieth, First Month (1075)","en_gloss":"Ten years apart in life and death, both dim and distant; without even trying to recall, impossible to forget."},"w04":{"en_title":"River Town: Hunting at Mizhou","en_gloss":"This old man gives way to youthful daring once more, leading a yellow hound on the left and bearing a goshawk on the right."},"w05":{"en_title":"Water Melody: When Will the Bright Moon Come?","en_gloss":"May we only live long and well, sharing the same bright moon across a thousand li."},"w06":{"en_title":"Calming the Waves","en_gloss":"A bamboo staff and straw sandals feel lighter than a horse—who is afraid? In one straw rain-cloak, I leave my whole life to the mist and rain."},"w07":{"en_title":"Cold Food Observance Calligraphic Scroll","en_gloss":"Since I came to Huangzhou, three Cold Food festivals have already passed."},"w08":{"en_title":"Charm of a Maiden Singer: Memories of Red Cliff","en_gloss":"The great river flows east, its waves washing away all the gallant figures of a thousand ages."},"w09":{"en_title":"First Rhapsody on Red Cliff","en_gloss":"Only the clear breeze on the river and the bright moon between the hills become music when the ear meets them and color when the eye beholds them."},"w10":{"en_title":"Second Rhapsody on Red Cliff","en_gloss":"The mountains stand high, the moon looks small, and as the water drops, the rocks emerge."},"w11":{"en_title":"Night Walk at Chengtian Temple","en_gloss":"What night lacks moonlight, and what place lacks bamboo and cypress? There are simply few idle people like the two of us."},"w12":{"en_title":"Written on the Wall of West Forest Temple","en_gloss":"Why we cannot know the true face of Mount Lu is only because we ourselves stand within the mountain."},"w13":{"en_title":"For Liu Jingwen","en_gloss":"Remember the best sights of the year: it is just when oranges turn yellow and tangerines are green."},"w14":{"en_title":"Quatrain in Huizhou","en_gloss":"Eating three hundred lychees a day, I would gladly remain a person of Lingnan forever."},"w15":{"en_title":"Crossing the Sea on the Night of the Twentieth, Sixth Month","en_gloss":"Nine deaths in the southern wilderness leave me no regret; this journey surpasses every wonder of my life."},"w16":{"en_title":"Self-Inscribed Portrait at Jinshan","en_gloss":"Ask what my life's achievements were: Huangzhou, Huizhou, and Danzhou."}},"office_en":{"s05":"Administrative Assistant of Fengxiang Prefecture","s06":"Administrator of the Petitioners' Drum Office and Auxiliary in the Historiography Institute","s08":"Administrator of the Office of Commissions","s09":"Vice Prefect of Hangzhou","s10":"Prefect of Mizhou","s11":"Prefect of Xuzhou","s12":"Prefect of Huzhou","s13":"Imprisoned in the Censorate","s14":"Deputy Militia Commissioner of Huangzhou, confined locally","s15":"Deputy Militia Commissioner of Ruzhou","s16":"Prefect of Dengzhou","s17":"Hanlin Academician and Drafter of Edicts","s18":"Prefect of Hangzhou","s19":"Prefect of Yingzhou and Yangzhou","s20":"Minister of War and Minister of Rites","s21":"Prefect of Dingzhou","s22":"Deputy Military Commissioner of Ningyuan, confined in Huizhou","s23":"Prefectural Aide of Qiongzhou, confined in Changhua","s24":"Gentleman for Court Service and Superintendent of the Yuju Temple in Chengdu"}},"stations":[{"id":"s01","place":"眉山","ancient":"眉州眉山","modern":"四川眉山","from":1037,"to":1056,"tier":null,"via":[],"facts":"景祐三年十二月十九日（公历1037年1月8日）生于眉州眉山。父亲苏洵，弟弟苏辙。1056年随父亲与弟弟出川赴京应试。"},{"id":"s02","place":"汴京","ancient":"东京开封府","modern":"河南开封","from":1056,"to":1057,"tier":null,"via":["成都","剑门","汉中","长安","洛阳"],"facts":"1057年（嘉祐二年）进士及第，主考官是欧阳修。同年四月母亲程夫人在家乡去世，兄弟二人回乡守丧。"},{"id":"s03","place":"眉山","ancient":"眉州眉山","modern":"四川眉山","from":1057,"to":1059,"tier":null,"via":["洛阳","长安","汉中","剑门","成都"],"facts":"为母守丧。1059年丧期满，全家乘船沿岷江、长江东下，过三峡，到江陵后改走陆路北上进京。"},{"id":"s04","place":"汴京","ancient":"东京开封府","modern":"河南开封","from":1060,"to":1061,"tier":null,"via":["乐山","宜宾","重庆","奉节","江陵","襄阳","邓州"],"facts":"1061年应制科考试，入第三等，授凤翔府签判，从此入仕。"},{"id":"s05","place":"凤翔","ancient":"凤翔府","modern":"陕西宝鸡凤翔区","from":1061.9,"to":1064.95,"tier":2,"office":"签书凤翔府节度判官厅公事","via":["洛阳","长安"],"facts":"第一个官职，地方副职。赴任途中写《和子由渑池怀旧》，有人生到处知何似，应似飞鸿踏雪泥之句。"},{"id":"s06","place":"汴京","ancient":"东京开封府","modern":"河南开封","from":1065,"to":1066.3,"tier":4,"office":"判登闻鼓院、直史馆","via":["长安","洛阳"],"facts":"1065年妻子王弗去世，年二十七。1066年父亲苏洵去世，兄弟扶柩由水路回蜀。"},{"id":"s07","place":"眉山","ancient":"眉州眉山","modern":"四川眉山","from":1066.3,"to":1068.95,"tier":null,"via":["宿州","泗州","扬州","金陵","九江","鄂州","江陵","奉节","重庆","宜宾","乐山"],"facts":"在眉山为父守丧。1068年续娶王闰之。这一年年底离开眉山，此后再也没有回过故乡。"},{"id":"s08","place":"汴京","ancient":"东京开封府","modern":"河南开封","from":1069.1,"to":1071.7,"tier":4,"office":"判官告院","via":["成都","剑门","汉中","长安","洛阳"],"facts":"王安石变法开始。苏轼上书论新法不便，受到排挤，1071年自请外放。"},{"id":"s09","place":"杭州","ancient":"杭州","modern":"浙江杭州","from":1071.9,"to":1074.7,"tier":2,"office":"杭州通判","via":["陈州","颍州","泗州","扬州","镇江","常州","苏州"],"facts":"第一次到杭州，做州里的副长官。写下《饮湖上初晴后雨》，把西湖比作西子。"},{"id":"s10","place":"密州","ancient":"密州","modern":"山东诸城","from":1074.9,"to":1076.95,"tier":3,"office":"知密州","via":["苏州","扬州","海州"],"facts":"第一次做一州长官。1075年正月写《江城子·乙卯正月二十日夜记梦》悼念亡妻王弗，同年冬写《江城子·密州出猎》；1076年中秋写《水调歌头》寄苏辙。"},{"id":"s11","place":"徐州","ancient":"徐州","modern":"江苏徐州","from":1077.3,"to":1079.2,"tier":3,"office":"知徐州","via":["济南"],"facts":"1077年秋黄河决口，洪水围城，苏轼在城墙上搭棚住下，过家门而不入，率众筑堤，城得保全。次年在城东门筑黄楼。"},{"id":"s12","place":"湖州","ancient":"湖州","modern":"浙江湖州","from":1079.3,"to":1079.57,"tier":3,"office":"知湖州","via":["泗州","扬州","镇江","苏州"],"facts":"到任约三个月。七月二十八日在湖州被捕，押解进京。御史从他的诗文里摘句，指控他讥讽朝政。"},{"id":"s13","place":"汴京","ancient":"御史台狱","modern":"河南开封","from":1079.6,"to":1079.99,"tier":0,"office":"下御史台狱","via":["苏州","镇江","扬州","泗州","宿州"],"facts":"八月十八日关进御史台狱，审讯一百多天。十二月二十八日结案出狱，贬黄州。御史台又称乌台，史称乌台诗案。"},{"id":"s14","place":"黄州","ancient":"黄州","modern":"湖北黄冈","from":1080.1,"to":1084.3,"tier":1,"office":"黄州团练副使，本州安置","via":["陈州","蔡州","光州","麻城"],"facts":"元丰三年二月一日到黄州，先寓居定惠院，后迁临皋亭。1081年开垦城东一片旧营地，地名东坡；1082年二月筑雪堂，自号东坡居士。1082年写出前后《赤壁赋》《念奴娇·赤壁怀古》《定风波》和《黄州寒食诗帖》。"},{"id":"s15","place":"金陵","ancient":"江宁府","modern":"江苏南京","from":1084.3,"to":1084.95,"tier":1,"office":"汝州团练副使","via":["九江","庐山","安庆"],"facts":"量移汝州。四月离开黄州东下，游庐山写《题西林壁》；七月在金陵见到退居钟山的王安石，两人谈诗说佛。随后上表请求在常州居住。"},{"id":"s16","place":"登州","ancient":"登州","modern":"山东蓬莱","from":1085.4,"to":1085.8,"tier":3,"office":"知登州","via":["常州","扬州","海州","密州"],"facts":"1085年神宗去世，高太后听政，旧党回朝。苏轼获准常州居住不久即起知登州，到任五天就被召回京城。"},{"id":"s17","place":"汴京","ancient":"东京开封府","modern":"河南开封","from":1085.95,"to":1089.3,"tier":5,"office":"翰林学士知制诰","via":["青州","济南"],"facts":"一年多里连升数级，1086年任翰林学士，替皇帝起草诏令。又因反对司马光全盘废除免役法，和旧党同僚也起了冲突，再次请求外放。"},{"id":"s18","place":"杭州","ancient":"杭州","modern":"浙江杭州","from":1089.5,"to":1091.2,"tier":3,"office":"知杭州","via":["宿州","泗州","扬州","镇江","常州","苏州"],"facts":"第二次到杭州，这回是一州长官。1090年疏浚西湖，用挖出的葑泥筑成一道长堤，后人叫它苏堤。"},{"id":"s19","place":"扬州","ancient":"扬州","modern":"江苏扬州","from":1091.3,"to":1092.7,"tier":3,"office":"知颍州、知扬州","via":["苏州","镇江","扬州","泗州","宿州","汴京","颍州"],"facts":"1091年先被召回任翰林学士承旨，几个月后外放颍州，次年改知扬州。"},{"id":"s20","place":"汴京","ancient":"东京开封府","modern":"河南开封","from":1092.7,"to":1093.7,"tier":5,"office":"兵部尚书、礼部尚书","via":["泗州","宿州"],"facts":"1092年召回，任兵部尚书，不久改礼部尚书，是他一生官位的最高点。1093年妻子王闰之去世，高太后去世。"},{"id":"s21","place":"定州","ancient":"定州","modern":"河北定州","from":1093.75,"to":1094.3,"tier":3,"office":"知定州","via":["大名","真定"],"facts":"出知北方边郡定州，整顿军纪。1094年哲宗亲政，新党重新掌权，苏轼被贬。"},{"id":"s22","place":"惠州","ancient":"惠州","modern":"广东惠州","from":1094.8,"to":1097.3,"tier":1,"office":"宁远军节度副使，惠州安置","via":["汝州","当涂","九江","虔州","大庾岭","韶州","广州"],"facts":"先贬英州，途中再贬惠州，翻越大庾岭进入岭南。1096年侍妾王朝云在惠州去世，年三十四。写《惠州一绝》。"},{"id":"s23","place":"儋州","ancient":"昌化军","modern":"海南儋州","from":1097.5,"to":1100.45,"tier":1,"office":"琼州别驾，昌化军安置","via":["广州","梧州","藤州","雷州","琼州"],"facts":"虚岁六十二，渡海到儋州，幼子苏过随行。途中在藤州与苏辙相遇，同行到雷州后分别，这是兄弟最后一面。在儋州办学讲书。1100年徽宗即位，遇赦北归，六月二十日夜渡海。"},{"id":"s24","place":"常州","ancient":"常州","modern":"江苏常州","from":1100.45,"to":1101.64,"tier":2,"office":"复朝奉郎、提举成都玉局观","via":["琼州","雷州","廉州","梧州","广州","韶州","大庾岭","虔州","九江","金陵","镇江"],"facts":"北归途中，1101年五月在镇江金山寺见到李公麟当年为他画的像，题《自题金山画像》。七月二十八日在常州去世，虚岁六十六。"}],"places":{"眉山":[103.83,30.05],"汴京":[114.31,34.8],"凤翔":[107.39,34.52],"杭州":[120.16,30.27],"密州":[119.41,36.0],"徐州":[117.18,34.26],"湖州":[120.09,30.89],"黄州":[114.87,30.45],"金陵":[118.78,32.06],"常州":[119.97,31.81],"登州":[120.76,37.81],"颍州":[115.81,32.89],"扬州":[119.42,32.39],"定州":[114.99,38.52],"惠州":[114.41,23.11],"儋州":[109.58,19.52],"成都":[104.07,30.67],"剑门":[105.57,32.2],"汉中":[107.03,33.07],"长安":[108.94,34.34],"洛阳":[112.45,34.62],"乐山":[103.77,29.55],"宜宾":[104.62,28.77],"重庆":[106.55,29.56],"奉节":[109.47,31.02],"江陵":[112.24,30.33],"襄阳":[112.14,32.04],"邓州":[112.09,32.69],"宿州":[116.98,33.64],"泗州":[118.52,33.05],"镇江":[119.45,32.2],"九江":[116.0,29.71],"鄂州":[114.3,30.57],"陈州":[114.88,33.73],"苏州":[120.62,31.3],"海州":[119.22,34.6],"济南":[117.0,36.65],"青州":[118.48,36.69],"蔡州":[114.36,33.0],"光州":[115.05,32.13],"麻城":[115.03,31.18],"安庆":[117.05,30.52],"庐山":[115.98,29.56],"大名":[115.15,36.28],"真定":[114.57,38.15],"汝州":[112.84,34.17],"当涂":[118.49,31.57],"虔州":[114.93,25.83],"大庾岭":[114.32,25.3],"韶州":[113.6,24.81],"广州":[113.26,23.13],"梧州":[111.28,23.48],"藤州":[110.92,23.37],"雷州":[110.08,20.91],"琼州":[110.33,20.03],"廉州":[109.2,21.66]},"tier_segments":[[1061.9,1064.95,2,"凤翔签判"],[1065.0,1066.3,4,"判登闻鼓院、直史馆"],[1069.1,1071.7,4,"判官告院"],[1071.9,1074.7,2,"杭州通判"],[1074.9,1076.95,3,"知密州"],[1077.3,1079.2,3,"知徐州"],[1079.3,1079.57,3,"知湖州"],[1079.57,1079.99,0,"御史台狱"],[1080.1,1084.3,1,"黄州团练副使"],[1084.3,1085.4,1,"汝州团练副使"],[1085.4,1085.9,3,"知登州"],[1085.9,1086.7,4,"礼部郎中、中书舍人"],[1086.7,1089.3,5,"翰林学士"],[1089.5,1091.2,3,"知杭州"],[1091.3,1091.6,5,"翰林学士承旨"],[1091.6,1092.2,3,"知颍州"],[1092.2,1092.7,3,"知扬州"],[1092.7,1093.7,5,"兵部、礼部尚书"],[1093.75,1094.3,3,"知定州"],[1094.3,1097.3,1,"惠州安置"],[1097.3,1100.45,1,"儋州安置"],[1100.45,1100.9,1,"廉州、永州安置"],[1100.9,1101.64,2,"提举成都玉局观"]],"gaps":[[1066.3,1069.1,"守父丧"]],"works":[{"id":"w01","t":1061.9,"station":"s05","title":"和子由渑池怀旧","line":"人生到处知何似，应似飞鸿踏雪泥。","place":"渑池"},{"id":"w02","t":1073.2,"station":"s09","title":"饮湖上初晴后雨","line":"欲把西湖比西子，淡妆浓抹总相宜。","place":"杭州"},{"id":"w03","t":1075.05,"station":"s10","title":"江城子·乙卯正月二十日夜记梦","line":"十年生死两茫茫，不思量，自难忘。","place":"密州"},{"id":"w04","t":1075.85,"station":"s10","title":"江城子·密州出猎","line":"老夫聊发少年狂，左牵黄，右擎苍。","place":"密州"},{"id":"w05","t":1076.7,"station":"s10","title":"水调歌头·明月几时有","line":"但愿人长久，千里共婵娟。","place":"密州"},{"id":"w06","t":1082.2,"station":"s14","title":"定风波·莫听穿林打叶声","line":"竹杖芒鞋轻胜马，谁怕？一蓑烟雨任平生。","place":"黄州"},{"id":"w07","t":1082.28,"station":"s14","title":"黄州寒食诗帖","line":"自我来黄州，已过三寒食。","place":"黄州"},{"id":"w08","t":1082.52,"station":"s14","title":"念奴娇·赤壁怀古","line":"大江东去，浪淘尽，千古风流人物。","place":"黄州"},{"id":"w09","t":1082.56,"station":"s14","title":"赤壁赋","line":"惟江上之清风，与山间之明月，耳得之而为声，目遇之而成色。","place":"黄州"},{"id":"w10","t":1082.8,"station":"s14","title":"后赤壁赋","line":"山高月小，水落石出。","place":"黄州"},{"id":"w11","t":1083.8,"station":"s14","title":"记承天寺夜游","line":"何夜无月？何处无竹柏？但少闲人如吾两人者耳。","place":"黄州"},{"id":"w12","t":1084.4,"station":"s15","title":"题西林壁","line":"不识庐山真面目，只缘身在此山中。","place":"庐山"},{"id":"w13","t":1090.8,"station":"s18","title":"赠刘景文","line":"一年好景君须记，最是橙黄橘绿时。","place":"杭州"},{"id":"w14","t":1096.4,"station":"s22","title":"惠州一绝","line":"日啖荔枝三百颗，不辞长作岭南人。","place":"惠州"},{"id":"w15","t":1100.47,"station":"s23","title":"六月二十日夜渡海","line":"九死南荒吾不恨，兹游奇绝冠平生。","place":"琼州海峡"},{"id":"w16","t":1101.4,"station":"s24","title":"自题金山画像","line":"问汝平生功业，黄州惠州儋州。","place":"镇江金山"}],"hero_poem":["心似已灰之木","身如不系之舟","问汝平生功业","黄州惠州儋州"],"huangzhou":{"budget_quote":"初到黄，廪入既绝，人口不少，私甚忧之。但痛自节俭，日用不得过百五十。每月朔便取四千五百钱，断为三十块，挂屋梁上，平旦用画叉挑取一块，即藏去叉，仍以大竹筒别贮用不尽者，以待宾客。","budget_source":"苏轼《答秦太虚书》，1080年，维基文库《东坡全集》本","budget_math":"4500 钱 ÷ 30 块 = 每天 150 钱","timeline":[["1080.2","二月一日到黄州，寓居定惠院"],["1080.5","迁居江边临皋亭；每月初取四千五百钱分作三十块挂在梁上"],["1081","友人马正卿替他申请到城东一片荒废旧营地，约数十亩，亲自开垦耕种，地名东坡"],["1082.2","在东坡筑雪堂，自号东坡居士"],["1082.3","三月七日沙湖道中遇雨，写《定风波》"],["1082.3","寒食节写《黄州寒食诗二首》，墨迹即《黄州寒食诗帖》"],["1082.7","七月既望夜游赤壁，写《赤壁赋》；同期写《念奴娇·赤壁怀古》"],["1082.10","十月之望再游，写《后赤壁赋》"],["1083.10","十月十二日夜访张怀民，写《记承天寺夜游》"],["1084.4","量移汝州，离开黄州"]],"dingfengbo_preface":"三月七日，沙湖道中遇雨，雨具先去，同行皆狼狈，余独不觉。已而遂晴，故作此词。","dingfengbo":["莫听穿林打叶声，何妨吟啸且徐行。","竹杖芒鞋轻胜马，谁怕？","一蓑烟雨任平生。","料峭春风吹酒醒，微冷，","山头斜照却相迎。","回首向来萧瑟处，归去，","也无风雨也无晴。"],"chibi_note":"黄州赤壁并非三国赤壁之战的战场，苏轼在词里也只写人道是三国周郎赤壁。"},"sources":["孔凡礼《苏轼年谱》，中华书局","林语堂《苏东坡传》（The Gay Genius: The Life and Times of Su Tungpo，1947）","李一冰《苏东坡新传》","王水照、崔铭《苏轼传》","《宋史·苏轼传》","苏轼诗文：《苏轼诗集》《苏轼文集》《东坡乐府》"],"pinyin":{"眉山":"Meishan","汴京":"Bianjing","凤翔":"Fengxiang","杭州":"Hangzhou","密州":"Mizhou","徐州":"Xuzhou","湖州":"Huzhou","黄州":"Huangzhou","金陵":"Jinling","常州":"Changzhou","登州":"Dengzhou (Penglai)","颍州":"Yingzhou","扬州":"Yangzhou","定州":"Dingzhou","惠州":"Huizhou","儋州":"Danzhou","成都":"Chengdu","剑门":"Jianmen","汉中":"Hanzhong","长安":"Chang'an","洛阳":"Luoyang","乐山":"Leshan","宜宾":"Yibin","重庆":"Chongqing","奉节":"Fengjie","江陵":"Jiangling","襄阳":"Xiangyang","邓州":"Dengzhou (Henan)","宿州":"Suzhou (Anhui)","泗州":"Sizhou","镇江":"Zhenjiang","九江":"Jiujiang","鄂州":"Ezhou","陈州":"Chenzhou","苏州":"Suzhou","海州":"Haizhou","济南":"Jinan","青州":"Qingzhou","蔡州":"Caizhou","光州":"Guangzhou (Henan)","麻城":"Macheng","安庆":"Anqing","庐山":"Mount Lu","大名":"Daming","真定":"Zhending","汝州":"Ruzhou","当涂":"Dangtu","虔州":"Qianzhou","大庾岭":"Dayu Pass","韶州":"Shaozhou","广州":"Guangzhou","梧州":"Wuzhou","藤州":"Tengzhou","雷州":"Leizhou","琼州":"Qiongzhou","廉州":"Lianzhou","长江":"Yangtze","淮河":"Huai River","运河":"Grand Canal","东海":"East China Sea","黄海":"Yellow Sea","渤海":"Bohai Sea","南海":"South China Sea","乌台":"Crow Terrace","翰林学士":"Hanlin","礼部尚书":"Minister of Rites","渑池":"Mianchi","琼州海峡":"Qiongzhou Strait","镇江金山":"Jinshan Hill, Zhenjiang"},"geo":{"coast":[[124.5,40.1],[124.3,39.85],[123.2,39.6],[122.3,39.25],[121.6,38.85],[121.15,38.75],[121.5,39.4],[122.0,40.2],[122.2,40.65],[121.9,40.9],[121.1,40.85],[120.8,40.6],[119.6,39.9],[118.9,39.2],[117.75,39.0],[117.6,38.4],[118.95,37.75],[119.0,37.15],[119.5,37.1],[119.9,37.2],[120.3,37.65],[120.75,37.82],[121.4,37.55],[122.1,37.5],[122.7,37.4],[122.4,36.9],[121.5,36.75],[121.1,36.6],[120.35,36.05],[119.95,35.85],[119.55,35.35],[119.35,34.75],[119.9,34.3],[120.45,33.75],[120.75,33.2],[120.95,32.75],[121.3,32.4],[121.9,31.8],[121.5,31.45],[121.95,31.05],[121.95,30.85],[121.3,30.7],[120.95,30.5],[120.6,30.4],[120.4,30.3],[120.7,30.15],[121.2,30.3],[121.75,30.0],[122.0,29.9],[121.95,29.45],[121.95,29.2],[121.6,28.95],[121.55,28.6],[121.45,28.25],[121.0,28.05],[120.85,27.9],[120.7,27.75],[120.55,27.45],[120.3,27.15],[120.15,26.8],[119.7,26.25],[119.65,25.95],[119.75,25.55],[119.1,25.3],[118.75,24.85],[118.1,24.45],[117.65,24.1],[117.4,23.7],[116.7,23.3],[116.3,22.95],[115.35,22.75],[114.85,22.65],[114.6,22.55],[114.1,22.5],[113.8,22.6],[113.65,22.8],[113.55,22.3],[113.55,22.15],[112.85,21.85],[111.95,21.75],[110.95,21.45],[110.4,21.2],[110.45,20.6],[110.2,20.25],[109.9,20.5],[109.75,21.05],[109.1,21.45],[108.65,21.7],[108.35,21.6],[107.95,21.55],[107.4,21.25],[106.7,20.7],[106.0,19.95],[105.75,19.2],[105.65,18.6],[106.3,18.0],[106.6,17.5]],"hainan":[[110.3,20.05],[110.7,20.05],[111.0,19.75],[110.65,19.2],[110.45,18.75],[110.1,18.4],[109.55,18.2],[109.1,18.35],[108.65,18.65],[108.6,19.15],[108.95,19.55],[109.3,19.85],[109.65,19.95],[110.0,20.05]],"taiwan":[[121.5,25.3],[121.95,25.0],[121.85,24.5],[121.6,23.9],[121.35,23.1],[120.9,22.3],[120.75,21.95],[120.6,22.3],[120.25,22.6],[120.1,23.0],[120.15,23.6],[120.4,24.2],[120.75,24.75],[121.05,25.05]],"yangtze":[[104.62,28.77],[105.44,28.89],[106.55,29.56],[107.39,29.7],[108.0,30.3],[108.4,30.8],[108.9,30.95],[109.47,31.02],[109.88,31.07],[110.35,31.05],[111.28,30.7],[111.75,30.42],[112.24,30.33],[112.4,29.72],[112.9,29.82],[113.15,29.45],[113.6,29.85],[114.3,30.57],[114.87,30.42],[115.4,30.18],[115.6,29.85],[116.0,29.74],[116.55,29.9],[117.05,30.5],[117.8,30.95],[118.37,31.35],[118.5,31.7],[118.78,32.08],[119.15,32.25],[119.45,32.24],[120.28,31.92],[120.6,31.95],[120.9,31.95],[121.3,31.85],[121.85,31.65]],"minjiang":[[103.62,31.0],[103.8,30.6],[103.83,30.05],[103.77,29.55],[103.95,29.2],[104.62,28.77]],"huai":[[113.5,32.4],[114.1,32.2],[114.9,32.3],[115.6,32.45],[116.3,32.5],[116.9,32.65],[117.4,32.95],[117.9,33.15],[118.52,33.05],[119.0,33.5],[119.6,33.8],[120.25,34.15]],"canal":[[[114.31,34.8],[115.0,34.6],[115.65,34.41],[116.98,33.64],[118.52,33.05]],[[119.15,33.5],[119.45,32.8],[119.42,32.39],[119.42,32.26]],[[119.45,32.2],[119.97,31.81],[120.3,31.57],[120.62,31.3],[120.75,30.75],[120.16,30.27]]],"labels":[["长江",[110.6,31.4],0],["淮河",[116.0,32.78],0],["运河",[116.05,34.32],34],["东海",[122.3,26.3],0],["黄海",[123.0,35.0],0],["渤海",[120.1,38.75],0],["南海",[115.0,19.6],0]]}};
+const $ = (s, r = document) => r.querySelector(s);
+const SVGNS = 'http://www.w3.org/2000/svg';
+const el = (tag, attrs = {}, parent) => { const n = document.createElementNS(SVGNS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); if (parent) parent.appendChild(n); return n; };
+let lang = 'zh';
+try { const v = localStorage.getItem('sdp-lang'); if (v === 'en' || v === 'zh') lang = v; } catch (e) {}
+const U = D.ui;
+const L = k => (U[k + '_' + lang] ?? U[k + '_zh'] ?? '');
+const fill = (s, o) => String(s).replace(/\{(\w)\}/g, (_, k) => (o[k] ?? ''));
+const pn = n => lang === 'zh' ? n : (D.pinyin[n] || n);
+const SECTIONS = ['hero', 'route', 'curve', 'huangzhou', 'sources'];
+const ST = D.stations;
+
+/* ---------- geography ---------- */
+const K = 36, C = Math.cos(Math.PI / 6), LON0 = 101.5, LAT0 = 41.5;
+const MW = Math.round(23 * K * C), MH = 24 * K;
+const P = ([lon, lat]) => [(lon - LON0) * K * C, (LAT0 - lat) * K];
+const coord = n => D.places[n];
+function smooth(pts) {
+  let d = `M${pts[0][0].toFixed(1)},${pts[0][1].toFixed(1)}`;
+  for (let i = 0; i < pts.length - 1; i++) {
+    const p0 = pts[i - 1] || pts[i], p1 = pts[i], p2 = pts[i + 1], p3 = pts[i + 2] || p2;
+    const c1 = [p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6];
+    const c2 = [p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6];
+    d += ` C${c1[0].toFixed(1)},${c1[1].toFixed(1)} ${c2[0].toFixed(1)},${c2[1].toFixed(1)} ${p2[0].toFixed(1)},${p2[1].toFixed(1)}`;
+  }
+  return d;
+}
+const poly = pts => 'M' + pts.map(p => P(p).map(v => v.toFixed(1)).join(',')).join(' L') + ' Z';
+const line = pts => 'M' + pts.map(p => P(p).map(v => v.toFixed(1)).join(',')).join(' L');
+function hav(a, b) { const R = 6371, r = Math.PI / 180, dLat = (b[1] - a[1]) * r, dLon = (b[0] - a[0]) * r; const x = Math.sin(dLat / 2) ** 2 + Math.cos(a[1] * r) * Math.cos(b[1] * r) * Math.sin(dLon / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(x)); }
+const LEGS = ST.map((s, i) => i === 0 ? null : [ST[i - 1].place, ...s.via, s.place]);
+const KM = LEGS.reduce((sum, leg) => { if (!leg) return sum; for (let i = 1; i < leg.length; i++) sum += hav(coord(leg[i - 1]), coord(leg[i])); return sum; }, 0);
+const tierColor = t => t == null ? 'var(--ink-3)' : t >= 4 ? 'var(--qing)' : t >= 2 ? 'var(--lv)' : t === 1 ? 'var(--zhe)' : 'var(--zhu)';
+const LABEL_POS = { '眉山': [10, 5, 'start'], '汴京': [-10, -8, 'end'], '凤翔': [0, -12, 'middle'], '杭州': [10, 14, 'start'], '湖州': [-10, 2, 'end'], '常州': [10, 6, 'start'], '金陵': [-10, 5, 'end'], '扬州': [10, -4, 'start'], '密州': [10, 5, 'start'], '登州': [-10, -6, 'end'], '徐州': [10, 5, 'start'], '定州': [10, 5, 'start'], '黄州': [8, 17, 'start'], '惠州': [10, 6, 'start'], '儋州': [-11, 14, 'end'] };
+
+const map = $('#map');
+map.setAttribute('viewBox', `0 0 ${MW} ${MH}`);
+let mapParts = {};
+function buildMap() {
+  map.innerHTML = '';
+  const g = D.geo;
+  const defs = el('defs', {}, map);
+  const pat = el('pattern', { id: 'waves', width: 46, height: 18, patternUnits: 'userSpaceOnUse' }, defs);
+  el('path', { d: 'M0 12 Q11.5 3 23 12 T46 12', fill: 'none', stroke: 'var(--river)', 'stroke-width': .8, opacity: .35 }, pat);
+  el('rect', { x: 0, y: 0, width: MW, height: MH, fill: 'url(#waves)' }, map);
+  const landD = poly([[LON0, LAT0], [124.5, LAT0], ...g.coast, [LON0, 17.5]]);
+  el('path', { d: landD, fill: 'var(--land)', stroke: 'var(--ink-2)', 'stroke-width': 1.1, 'stroke-linejoin': 'round' }, map);
+  for (const isl of [g.hainan, g.taiwan]) el('path', { d: poly(isl), fill: 'var(--land)', stroke: 'var(--ink-2)', 'stroke-width': 1.1 }, map);
+  el('path', { d: smooth(g.yangtze.map(P)), fill: 'none', stroke: 'var(--river)', 'stroke-width': 2.6, opacity: .75, 'stroke-linecap': 'round' }, map);
+  el('path', { d: smooth(g.minjiang.map(P)), fill: 'none', stroke: 'var(--river)', 'stroke-width': 1.5, opacity: .65 }, map);
+  el('path', { d: smooth(g.huai.map(P)), fill: 'none', stroke: 'var(--river)', 'stroke-width': 1.5, opacity: .6 }, map);
+  for (const seg of g.canal) el('path', { d: line(seg), fill: 'none', stroke: 'var(--river)', 'stroke-width': 1.6, 'stroke-dasharray': '5 3', opacity: .8 }, map);
+  const lab = el('g', {}, map);
+  for (const [k, lonlat, rot] of g.labels) {
+    const [x, y] = P(lonlat);
+    const isSea = k.endsWith('海');
+    const t = el('text', { x, y, 'text-anchor': 'middle', transform: `rotate(${rot} ${x} ${y})`, 'font-size': isSea ? 17 : 13, fill: 'var(--river)', opacity: isSea ? .8 : .95, style: 'stroke:none' }, lab);
+    t.dataset.zh = k; t.dataset.sp = isSea ? 6 : 2; t.textContent = pn(k);
+  }
+  const legsG = el('g', {}, map);
+  mapParts.legs = LEGS.map((leg, i) => {
+    if (!leg) return null;
+    const p = el('path', { d: smooth(leg.map(n => P(coord(n)))), class: 'leg future' }, legsG);
+    p.dataset.color = tierColor(ST[i].tier);
+    return p;
+  });
+  const plG = el('g', {}, map);
+  const uniq = [...new Set(ST.map(s => s.place))];
+  mapParts.places = {};
+  for (const n of uniq) {
+    const [x, y] = P(coord(n));
+    const gg = el('g', { class: 'pl', tabindex: 0, role: 'button' }, plG);
+    el('circle', { class: 'dot', cx: x, cy: y, r: 4.6 }, gg);
+    const [dx, dy, anc] = LABEL_POS[n] || [10, 5, 'start'];
+    const t = el('text', { x: x + dx, y: y + dy, 'text-anchor': anc }, gg);
+    t.textContent = pn(n); t.dataset.zh = n;
+    const go = () => { const after = ST.findIndex((s, i) => i > state.idx && s.place === n); setIdx(after >= 0 ? after : ST.findIndex(s => s.place === n)); stop(); };
+    gg.addEventListener('click', go);
+    gg.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+    mapParts.places[n] = gg;
+  }
+  const mk = el('g', { class: 'marker' }, map);
+  el('circle', { class: 'halo', r: 9, cx: 0, cy: 0 }, mk);
+  el('circle', { class: 'core', r: 6.5, cx: 0, cy: 0 }, mk);
+  mapParts.marker = mk;
+}
+
+const state = { idx: 0, playing: null, prevIdx: -1 };
+function renderMapState(animate) {
+  const i = state.idx;
+  mapParts.legs.forEach((p, k) => {
+    if (!p) return;
+    p.style.transition = 'none';
+    if (k < i) { p.setAttribute('class', 'leg past'); p.style.stroke = p.dataset.color; p.style.strokeDasharray = ''; p.style.strokeDashoffset = ''; }
+    else if (k === i) {
+      p.setAttribute('class', 'leg past now'); p.style.stroke = p.dataset.color;
+      const len = p.getTotalLength();
+      if (animate && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        p.style.strokeDasharray = len; p.style.strokeDashoffset = len;
+        p.getBoundingClientRect();
+        p.style.transition = 'stroke-dashoffset 1.1s ease-in-out';
+        p.style.strokeDashoffset = 0;
+      } else { p.style.strokeDasharray = ''; p.style.strokeDashoffset = ''; }
+    } else { p.setAttribute('class', 'leg future'); p.style.stroke = ''; p.style.strokeDasharray = ''; p.style.strokeDashoffset = ''; }
+  });
+  const seen = new Set(ST.slice(0, i + 1).map(s => s.place));
+  for (const n in mapParts.places) mapParts.places[n].classList.toggle('seen', seen.has(n));
+  const [x, y] = P(coord(ST[i].place));
+  mapParts.marker.setAttribute('transform', `translate(${x} ${y})`);
+  mapParts.marker.parentNode.appendChild(mapParts.marker);
+}
+const yr = v => Math.floor(v);
+const age = v => Math.max(1, yr(v) - 1035);
+function renderCard() {
+  const s = ST[state.idx], c = D.copy.stations[s.id];
+  const y0 = yr(s.from), y1 = yr(s.to);
+  const span = y0 === y1 ? `${y0}` : `${y0}–${y1}`;
+  const a0 = s.id === 's01' ? 1 : age(s.from), a1 = age(s.to);
+  const ageS = a0 === a1 ? `${a0}` : `${a0}–${a1}`;
+  const office = s.office ? (lang === 'zh' ? s.office : (D.copy.office_en[s.id] || s.office)) : '';
+  const place = lang === 'zh' ? s.place : c.en_place;
+  const sub = lang === 'zh' ? `${s.ancient} · 今${s.modern}` : (s.ancient !== s.place ? pn(s.place) : '');
+  const works = D.works.filter(w => w.station === s.id);
+  const via = s.via.length ? `${L('route_via')}${lang === 'zh' ? '：' : ': '}${s.via.map(pn).join(lang === 'zh' ? '、' : ', ')}` : '';
+  $('#card').innerHTML = `
+    <div class="card-n num">${fill(L('route_station_n'), { i: state.idx + 1, n: ST.length })}</div>
+    <div class="card-place"><h3>${place}</h3>${lang === 'zh' ? `<small>${sub}</small>` : ''}</div>
+    <div class="card-title">${lang === 'zh' ? c.zh_title : c.en_title}</div>
+    <dl class="kv">
+      <dt>${L('route_time')}</dt><dd class="num">${span}</dd>
+      <dt>${L('route_age')}</dt><dd class="num">${ageS}</dd>
+      ${office ? `<dt>${L('route_office')}</dt><dd>${office}</dd>` : ''}
+    </dl>
+    <p class="card-body">${lang === 'zh' ? c.zh_body : c.en_body}</p>
+    ${works.length ? `<div class="works-h">${L('route_works')}</div>` + works.map(w => `<div class="work"><b>${lang === 'zh' ? '《' + w.title + '》' : D.copy.works[w.id].en_title}</b>${w.place !== s.place ? `<span class="wplace"> · ${pn(w.place)}</span>` : ''}<q lang="zh">${w.line}</q>${lang === 'en' ? `<p class="gloss">${D.copy.works[w.id].en_gloss}</p>` : ''}</div>`).join('') : ''}
+    ${via ? `<p class="via">${via}</p>` : ''}`;
+}
+function setIdx(i, animate = true) {
+  state.idx = Math.max(0, Math.min(ST.length - 1, i));
+  $('#scrub').value = state.idx;
+  renderMapState(animate); renderCard();
+}
+function stop() { if (state.playing) { clearInterval(state.playing); state.playing = null; } $('#play-l').textContent = L('route_play'); }
+function play() {
+  if (state.playing) { stop(); return; }
+  if (state.idx >= ST.length - 1) setIdx(0, false);
+  $('#play-l').textContent = L('route_pause');
+  state.playing = setInterval(() => { if (state.idx >= ST.length - 1) { stop(); return; } setIdx(state.idx + 1); }, 1700);
+}
+$('#prev').onclick = () => { stop(); setIdx(state.idx - 1); };
+$('#next').onclick = () => { stop(); setIdx(state.idx + 1); };
+$('#play').onclick = play;
+$('#scrub').addEventListener('input', e => { stop(); setIdx(+e.target.value); });
+function jumpTo(id) { stop(); setIdx(ST.findIndex(s => s.id === id)); $('#route').scrollIntoView(); }
+
+function renderLegend() {
+  const T = L('curve_tiers');
+  const items = [['var(--qing)', `${T[0]} · ${T[1]}`], ['var(--lv)', `${T[2]} · ${T[3]}`], ['var(--zhe)', T[4]], ['var(--zhu)', T[5]]];
+  $('#legend').innerHTML = `<span><i class="dash"></i>${L('route_legend_pre')}</span>` + items.map(([c, t]) => `<span><i style="background:${c}"></i>${t}</span>`).join('');
+}
+
+/* ---------- career curve ---------- */
+const CW = 1000, CH = 440, CR = 16, CT = 128, CB = 44, X0 = 1060, X1 = 1102;
+let CL = 118;
+const cx = t => CL + (t - X0) / (X1 - X0) * (CW - CL - CR);
+const rowH = (CH - CT - CB) / 5;
+const cy = tier => CT + (5 - tier) * rowH;
+let selWork = 'w06';
+function renderCurve() {
+  CL = lang === 'zh' ? 118 : 158;
+  const sv = $('#cv'); sv.innerHTML = ''; sv.setAttribute('viewBox', `0 0 ${CW} ${CH}`);
+  const T = L('curve_tiers');
+  const defs = el('defs', {}, sv);
+  const gr = el('linearGradient', { id: 'ridgeFill', x1: 0, y1: 0, x2: 0, y2: 1 }, defs);
+  el('stop', { offset: '0%', 'stop-color': 'var(--lv)', 'stop-opacity': .38 }, gr);
+  el('stop', { offset: '100%', 'stop-color': 'var(--qing)', 'stop-opacity': .05 }, gr);
+  const hatch = el('pattern', { id: 'hatch', width: 6, height: 6, patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(45)' }, defs);
+  el('line', { x1: 0, y1: 0, x2: 0, y2: 6, stroke: 'var(--ink-3)', 'stroke-width': 1, opacity: .45 }, hatch);
+  // tier grid
+  for (let t = 0; t <= 5; t++) {
+    el('line', { x1: CL, x2: CW - CR, y1: cy(t), y2: cy(t), stroke: 'var(--line)', 'stroke-width': 1 }, sv);
+    const tx = el('text', { x: CL - 12, y: cy(t) + 5, 'text-anchor': 'end', 'font-size': 14 }, sv); tx.textContent = T[5 - t];
+  }
+  // banished bands
+  for (const [a, b, tier] of D.tier_segments) if (tier === 1) el('rect', { x: cx(a), y: CT - 8, width: cx(b) - cx(a), height: CH - CB - CT + 8, fill: 'var(--shade)' }, sv);
+  // mourning gap
+  for (const [a, b] of D.gaps) {
+    el('rect', { x: cx(a), y: CT - 8, width: cx(b) - cx(a), height: CH - CB - CT + 8, fill: 'url(#hatch)' }, sv);
+  }
+  // ridge path: break at gaps > .6y
+  const segs = D.tier_segments;
+  const runs = []; let cur = [];
+  segs.forEach((s, i) => { if (i && s[0] - segs[i - 1][1] > .6) { runs.push(cur); cur = []; } cur.push(s); });
+  runs.push(cur);
+  for (const run of runs) {
+    const pts = [];
+    run.forEach(([a, b, tier]) => { pts.push([cx(a), cy(tier)], [cx(b), cy(tier)]); });
+    const d = 'M' + pts.map(p => p.map(v => v.toFixed(1)).join(',')).join(' L');
+    el('path', { d: d + ` L${pts[pts.length - 1][0].toFixed(1)},${CH - CB} L${pts[0][0].toFixed(1)},${CH - CB} Z`, fill: 'url(#ridgeFill)' }, sv);
+    el('path', { d, fill: 'none', stroke: 'var(--ink)', 'stroke-width': 2.2, 'stroke-linejoin': 'round' }, sv);
+  }
+  // axis
+  el('line', { x1: CL, x2: CW - CR, y1: CH - CB, y2: CH - CB, stroke: 'var(--ink-2)', 'stroke-width': 1 }, sv);
+  for (let y = 1060; y <= 1100; y += 5) {
+    el('line', { x1: cx(y), x2: cx(y), y1: CH - CB, y2: CH - CB + 5, stroke: 'var(--ink-2)' }, sv);
+    const tx = el('text', { x: cx(y), y: CH - CB + 21, 'text-anchor': 'middle', 'font-size': 13, class: 'num' }, sv); tx.textContent = y;
+  }
+  const ax = el('text', { x: CW - CR, y: CH - 4, 'text-anchor': 'end', 'font-size': 12, fill: 'var(--ink-3)' }, sv); ax.textContent = L('curve_axis');
+  // annotations (place / office names)
+  const ann = [[1082.2, 1, '黄州'], [1095.8, 1, '惠州'], [1098.9, 1, '儋州'], [1079.78, 0, '乌台'], [1088, 5, '翰林学士'], [1093.2, 5, '礼部尚书'], [1067.7, 2.5, '守丧']];
+  for (const [t, tier, n] of ann) {
+    const isGap = n === '守丧';
+    const tx = el('text', { x: cx(t), y: isGap ? cy(tier) : cy(tier) - 9, 'text-anchor': 'middle', 'font-size': isGap ? 13 : 14, fill: n === '乌台' ? 'var(--zhu)' : isGap ? 'var(--ink-3)' : 'var(--ink)', 'font-weight': 600 }, sv);
+    tx.textContent = isGap ? L('curve_gap') : (lang === 'zh' ? n : D.pinyin[n] || n);
+    if (n === '乌台') { tx.setAttribute('x', cx(1079.35)); tx.setAttribute('y', cy(0) - 6); tx.setAttribute('text-anchor', 'end'); }
+  }
+  // works seals, staggered rows
+  const rowsX = [-99, -99, -99, -99];
+  const g = el('g', {}, sv);
+  for (const w of D.works) {
+    const x = cx(w.t);
+    let r = rowsX.findIndex(v => x - v > 20); if (r < 0) r = 3; rowsX[r] = x;
+    const y = 20 + r * 24;
+    const tierAt = (D.tier_segments.find(s => w.t >= s[0] && w.t <= s[1]) || [0, 0, 2])[2];
+    el('line', { x1: x, x2: x, y1: y + 18, y2: cy(tierAt), stroke: 'var(--zhu)', 'stroke-width': 1, 'stroke-dasharray': '1 3', opacity: .7 }, g);
+    const sg = el('g', { class: 'wseal' + (w.id === selWork ? ' on' : ''), tabindex: 0, role: 'button' }, g);
+    sg.setAttribute('aria-label', w.title);
+    el('rect', { x: x - 8, y, width: 16, height: 16, rx: 2 }, sg);
+    const pick = () => { selWork = w.id; renderCurve(); };
+    sg.addEventListener('click', pick);
+    sg.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
+  }
+  const wl = el('text', { x: CL - 12, y: 52, 'text-anchor': 'end', 'font-size': 13, fill: 'var(--zhu)' }, sv); wl.textContent = L('curve_works');
+  renderWork();
+}
+function renderWork() {
+  const w = D.works.find(x => x.id === selWork), cw = D.copy.works[w.id];
+  $('#wdetail').innerHTML = `<div><div class="meta num">${Math.floor(w.t)} · ${pn(w.place)}</div><h3>${lang === 'zh' ? '《' + w.title + '》' : cw.en_title}</h3></div>
+    <div><q lang="zh">${w.line}</q>${lang === 'en' ? `<p class="gloss">${cw.en_gloss}</p>` : ''}</div>`;
+}
+function renderInsight() {
+  const inBan = D.works.filter(w => { const s = D.tier_segments.find(s => w.t >= s[0] && w.t <= s[1]); return s && s[2] === 1; }).length;
+  const total = D.tier_segments.reduce((a, s) => a + (s[1] - s[0]), 0);
+  const ban = D.tier_segments.filter(s => s[2] === 1).reduce((a, s) => a + (s[1] - s[0]), 0);
+  const p = Math.round(ban / total * 100) + '%';
+  $('#insight').textContent = fill(L('curve_insight'), { n: inBan, m: D.works.length, p });
+}
+
+/* ---------- huangzhou ---------- */
+let taken = 0;
+function buildBeam() {
+  const sv = $('#beam'); sv.innerHTML = '';
+  el('rect', { x: 6, y: 14, width: 588, height: 20, rx: 3, fill: 'var(--zhe)' }, sv);
+  for (let k = 0; k < 4; k++) el('line', { x1: 14, x2: 586, y1: 19 + k * 4, y2: 20 + k * 4, stroke: 'var(--silk)', 'stroke-width': .6, opacity: .25 }, sv);
+  for (let i = 0; i < 30; i++) {
+    const x = 22 + i * 19.2;
+    const g = el('g', { class: 'coin-str' + (i < taken ? ' gone' : '') }, sv);
+    el('line', { x1: x, x2: x, y1: 34, y2: 176, stroke: 'var(--ink-2)', 'stroke-width': 1 }, g);
+    for (let k = 0; k < 9; k++) {
+      const y = 48 + k * 14.5;
+      el('circle', { cx: x, cy: y, r: 6.6, fill: 'var(--tong)', stroke: 'var(--ink-2)', 'stroke-width': .6 }, g);
+      el('rect', { x: x - 2, y: y - 2, width: 4, height: 4, fill: 'var(--silk-2)' }, g);
+    }
+  }
+  updateBudget();
+}
+function updateBudget() {
+  const strs = $('#beam').querySelectorAll('.coin-str');
+  strs.forEach((g, i) => g.classList.toggle('gone', i < taken));
+  const left = 30 - taken;
+  $('#bcount').textContent = taken >= 30 ? L('huang_budget_done') : (taken ? fill(L('huang_budget_day'), { d: taken }) + ' · ' : '') + fill(L('huang_budget_left'), { r: left });
+  $('#take').disabled = taken >= 30;
+}
+$('#take').onclick = () => { if (taken < 30) { taken++; updateBudget(); } };
+$('#reset').onclick = () => { taken = 0; updateBudget(); };
+
+function renderHuang() {
+  const H = D.huangzhou;
+  $('#bquote').textContent = H.budget_quote;
+  $('#bquote-gloss').textContent = U.huang_budget_quote_gloss_en;
+  $('#bsrc').textContent = L('budget_source');
+  const items = lang === 'zh' ? U.huang_tl_zh : U.huang_tl_en;
+  $('#tl').innerHTML = H.timeline.map(([d], i) => `<li class="${/《/.test(U.huang_tl_zh[i]) ? 'w' : ''}"><span class="y">${d.split('.')[0]}</span><span>${items[i]}</span></li>`).join('');
+  $('#dfb-pre').textContent = H.dingfengbo_preface;
+  $('#dfb').innerHTML = H.dingfengbo.map(l => `<span>${l}</span>`).join('');
+  $('#dfb-gloss').textContent = U.huang_poem_gloss_en;
+}
+
+/* ---------- hero ---------- */
+function renderHero() {
+  $('#h1').textContent = lang === 'zh' ? '苏东坡的一生' : U.hero_title_en;
+  $('#poem').innerHTML = D.hero_poem.map(l => `<span>${l}</span>`).join('');
+  $('#poem-gloss').textContent = U.hero_poem_gloss_en;
+  $('#hero-seals').innerHTML = [['黄州', 's14'], ['惠州', 's22'], ['儋州', 's23']].map(([n, id]) =>
+    `<button class="seal place-seal" type="button" data-go="${id}" aria-label="${pn(n)}"><i>${n[0]}</i><i>${n[1]}</i></button>`).join('');
+  $('#hero-seals').querySelectorAll('[data-go]').forEach(b => b.onclick = () => jumpTo(b.dataset.go));
+}
+$('#cta').onclick = () => { setIdx(0, false); $('#route').scrollIntoView(); setTimeout(play, 600); };
+function buildRidges() {
+  const sv = $('#ridges'); sv.innerHTML = '';
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const layers = [['var(--qing)', .22, 40, 70], ['var(--lv)', .32, 70, 50], ['var(--lv)', .5, 105, 34]];
+  for (const [c, o, base, amp] of layers) {
+    let d = `M0,150 L0,${base}`;
+    let y = base;
+    for (let x = 0; x <= 1200; x += 24) { y = Math.max(base - amp, Math.min(base + amp * .6, y + (rnd() - .5) * amp * .7)); d += ` L${x},${y.toFixed(1)}`; }
+    d += ' L1200,150 Z';
+    el('path', { d, fill: c, opacity: o }, sv);
+  }
+}
+
+/* ---------- sources ---------- */
+function renderSources() {
+  $('#conv').innerHTML = L('src_conv').map(s => `<li>${s}</li>`).join('');
+  const books = lang === 'zh' ? D.sources : U.src_books_en;
+  $('#books').innerHTML = books.map(s => `<li>${s}</li>`).join('');
+}
+
+/* ---------- toc ---------- */
+function renderToc() {
+  const labels = U['toc_' + lang];
+  $('#toc').innerHTML = SECTIONS.map((id, i) => `<li><a href="#${id}" data-sec="${id}">${labels[i]}</a></li>`).join('');
+  $('#tabs').innerHTML = SECTIONS.map((id, i) => `<a href="#${id}" data-sec="${id}">${labels[i]}</a>`).join('');
+  $('#toc-k').textContent = L('toc_head');
+  markToc(currentSec);
+}
+let currentSec = 'hero';
+function markToc(id) {
+  currentSec = id;
+  document.querySelectorAll('[data-sec]').forEach(a => a.classList.toggle('on', a.dataset.sec === id));
+  const tab = $('#tabs').querySelector(`[data-sec="${id}"]`);
+  if (tab && getComputedStyle($('#tabs')).display !== 'none') { const box = $('#tabs'); box.scrollTo({ left: tab.offsetLeft - box.clientWidth / 2 + tab.clientWidth / 2, behavior: 'smooth' }); }
+}
+function onScroll() {
+  const y = innerHeight * .3;
+  let best = SECTIONS[0];
+  for (const id of SECTIONS) { const r = document.getElementById(id).getBoundingClientRect(); if (r.top <= y) best = id; }
+  if (best !== currentSec) markToc(best);
+}
+addEventListener('scroll', onScroll, { passive: true });
+
+/* ---------- language ---------- */
+function applyLang() {
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  $('#lang-zh').setAttribute('aria-pressed', lang === 'zh');
+  $('#lang-en').setAttribute('aria-pressed', lang === 'en');
+  document.querySelectorAll('[data-i]').forEach(n => { n.textContent = L(n.dataset.i); });
+  $('#st-km').textContent = (Math.round(KM / 100) * 100).toLocaleString('en-US');
+  $('#st-pl').textContent = new Set(ST.map(s => s.place)).size;
+  $('#st-n').textContent = ST.length;
+  $('#play-l').textContent = state.playing ? L('route_pause') : L('route_play');
+  map.querySelectorAll('text[data-zh]').forEach(t => { t.textContent = pn(t.dataset.zh); if (t.dataset.sp) t.setAttribute('letter-spacing', lang === 'zh' ? t.dataset.sp : 0); });
+  renderHero(); renderLegend(); renderCard(); renderCurve(); renderInsight(); renderHuang(); updateBudget(); renderSources(); renderToc();
+}
+document.querySelectorAll('.lang button').forEach(b => b.onclick = () => {
+  lang = b.dataset.lang;
+  try { localStorage.setItem('sdp-lang', lang); } catch (e) {}
+  applyLang();
+});
+
+buildRidges(); buildMap(); buildBeam();
+applyLang();
+setIdx(0, false);
+onScroll();
+</script>
+</body>
+</html>
