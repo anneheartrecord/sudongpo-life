@@ -5,7 +5,7 @@ build/artifact.html (the same page as a body fragment, for hosts that supply
 their own document skeleton). Prints independent checks of the numbers the
 page computes at runtime, so a data change that shifts them is visible.
 """
-import json, math, pathlib
+import html, json, math, pathlib
 
 here = pathlib.Path(__file__).parent
 f = json.loads((here / 'data/facts.json').read_text())
@@ -124,7 +124,7 @@ cut = fragment.index('</style>') + len('</style>')
 head = fragment[:cut].replace('<meta name="claude:viewport-fit-sides" content="cover">\n', '')
 page = ('<!doctype html>\n<html lang="zh-CN">\n<head>\n<meta charset="utf-8">\n'
         '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'
-        f'<meta name="description" content="{c1["ui"]["hero_lede_zh"]}">\n'
+        f'<meta name="description" content="{html.escape(c1["ui"]["hero_lede_zh"])}">\n'
         f'{head}\n</head>\n<body>{fragment[cut:]}</body>\n</html>\n')
 (here / 'index.html').write_text(page)
 print('bytes', len(page.encode()))

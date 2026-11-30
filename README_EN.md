@@ -39,9 +39,9 @@ On a phone the contents list becomes a row of tabs at the top, and the page swit
 
 Fact-checking is still in progress. Treat the page as material for telling the story, not as settled scholarship.
 
-- **Checked against online sources**: his birth and death dates, the arrest and jailing dates of the Crow Terrace case, his arrival in Huangzhou, the visit to Mount Lu and the meeting with Wang Anshi in Jinling after he left Huangzhou, the Snow Hall being built in 1082, and the text of the letter to Qin Guan.
+- **Checked against online sources**: his birth and death dates, the arrest and jailing dates of the Crow Terrace case, his lodgings in Huangzhou, the Snow Hall being built in 1082, leaving Huangzhou in 1084 for Mount Lu and a visit to Wang Anshi in Jinling, inscribing the portrait by Li Gonglin at Jinshan Temple in 1101, and the text of the letter to Qin Guan. The sources are Wikipedia, news articles and Wikisource, not yet the chronicle itself.
 
-- **Not yet checked one by one**: the dates and offices of the other stops, every poem and essay text except that letter, and all waypoints on the map. The waypoints are an illustrative route pieced together from common accounts; coastlines and rivers follow their rough present-day course.
+- **Not yet checked one by one**: the exact day he arrived in Huangzhou, the dates and offices of the other stops, every poem and essay text except that letter, and all waypoints on the map. The waypoints are an illustrative route pieced together from common accounts; coastlines and rivers follow their rough present-day course.
 
 The full list and its progress are in [docs/PROGRESS.md](docs/PROGRESS.md), which, like [docs/PLAN.md](docs/PLAN.md), is written in Chinese. If you find a mistake, please open an issue, ideally citing the chronicle or book and page.
 
@@ -93,7 +93,7 @@ docs/PROGRESS.md    progress: version log, fact-check list and known issues
 
 ## Reading list
 
-The plan is to check facts against Kong Fanli's *Chronicle of Su Shi* (苏轼年谱). The narrative draws on Lin Yutang's *The Gay Genius*, Li Yibing's *A New Biography of Su Dongpo*, Wang Shuizhao and Cui Ming's *Biography of Su Shi*, and his biography in the *History of Song*. Poem and essay texts follow his collected poems, prose and lyrics. Checking against these books is still under way.
+These are the books the facts are still to be checked against; the current page has not yet been checked against them: Kong Fanli's *Chronicle of Su Shi* (苏轼年谱), Lin Yutang's *The Gay Genius*, Li Yibing's *A New Biography of Su Dongpo*, Wang Shuizhao and Cui Ming's *Biography of Su Shi*, his biography in the *History of Song*, and, for poem and essay texts, his collected poems, prose and lyrics. Where they disagree, the plan is to follow the chronicle.
 
 ## License
 
